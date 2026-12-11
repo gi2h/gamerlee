@@ -551,40 +551,85 @@ class GamerleeBot:
             _pass = os.environ.get("GAMERLEE_PASSWORD", "")
             _sel = ("input[name='fp_email'], input[name='email'], "
                     "input[name='wallet'], input[type='email']")
-            try:
-                _inp = driver.find_element(By.CSS_SELECTOR, _sel)
-            except Exception:
+            _inp = None
+            for _try_i in range(6):
+                for _el in driver.find_elements(By.CSS_SELECTOR, _sel):
+                    try:
+                        if _el.is_displayed() and _el.is_enabled():
+                            _inp = _el
+                            break
+                    except Exception:
+                        pass
+                if _inp is not None:
+                    break
                 try:
                     _lk = driver.find_element(
                         By.XPATH,
-                        "//a[contains(@href,'login') or contains(.,'Login')]")
-                    _lk.click()
-                    time.sleep(3)
-                    _inp = driver.find_element(By.CSS_SELECTOR, _sel)
-                except Exception:
-                    _log("gamerlee: headless login form email tidak "
-                         "ketemu", "WRN")
-                    return False
-            _inp.clear()
-            _inp.send_keys(_email)
-            if _pass:
-                try:
-                    _pw = driver.find_element(
-                        By.CSS_SELECTOR,
-                        "input[name='password'], input[type='password']")
-                    _pw.clear()
-                    _pw.send_keys(_pass)
+                        "//a[contains(@href,'login') or "
+                        "contains(.,'Login') or contains(.,'Masuk')]")
+                    driver.execute_script("arguments[0].click();", _lk)
                 except Exception:
                     pass
+                time.sleep(3)
+            if _inp is None:
+                _dbg = []
+                for _e2 in driver.find_elements(By.TAG_NAME, "input")[:8]:
+                    try:
+                        _dbg.append(
+                            f"{_e2.get_attribute('type')}/"
+                            f"{(_e2.get_attribute('name') or '')[:20]}"
+                            f"/vis={_e2.is_displayed()}")
+                    except Exception:
+                        pass
+                _log(f"gamerlee: headless login form email tidak "
+                     f"ketemu title={driver.title[:40]!r} "
+                     f"inputs={_dbg}", "WRN")
+                return False
             try:
-                _btn = driver.find_element(
-                    By.CSS_SELECTOR,
-                    "form button[type='submit'], "
-                    "form input[type='submit'], button[type='submit']")
-                _btn.click()
+                _inp.click()
+                _inp.clear()
+                _inp.send_keys(_email)
             except Exception:
-                _inp.submit()
-            time.sleep(5)
+                driver.execute_script(
+                    "arguments[0].focus();"
+                    "arguments[0].value=arguments[1];"
+                    "arguments[0].dispatchEvent(new Event('input',"
+                    "{bubbles:true}));"
+                    "arguments[0].dispatchEvent(new Event('change',"
+                    "{bubbles:true}));", _inp, _email)
+            if _pass:
+                try:
+                    for _el in driver.find_elements(
+                            By.CSS_SELECTOR,
+                            "input[name='password'], "
+                            "input[type='password']"):
+                        if _el.is_displayed() and _el.is_enabled():
+                            _el.click()
+                            _el.clear()
+                            _el.send_keys(_pass)
+                            break
+                except Exception:
+                    pass
+            _clicked = False
+            try:
+                _form = _inp.find_element(By.XPATH, "./ancestor::form[1]")
+                for _b in _form.find_elements(
+                        By.CSS_SELECTOR,
+                        "button[type='submit'], input[type='submit'], "
+                        "button"):
+                    if _b.is_displayed() and _b.is_enabled():
+                        driver.execute_script(
+                            "arguments[0].click();", _b)
+                        _clicked = True
+                        break
+            except Exception:
+                pass
+            if not _clicked:
+                try:
+                    _inp.submit()
+                except Exception:
+                    pass
+            time.sleep(8)
             driver.get("https://gamerlee.com/play/ltc")
             _t0 = time.time()
             _ok = False
