@@ -42208,10 +42208,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes votes={1: ['t'], 2: ['s'], 3: ['w'], 4: ['w'], 5: ['w'], 6: ['s'], 7: ['m'], 8: ['h', 'w']}"
+  "note": "kind=stripes votes={1: ['t'], 2: ['s'], 3: ['w'], 4: ['w'], 5: ['w'], 6: ['s'], 7: ['m'], 8: ['h', 'w']} | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "c70afce5733489a509ef2b98": {
   "key": "NOTHING ON THE HEAD",
@@ -42300,10 +42300,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual harvest batch"
+  "note": "kind=size via manual visual harvest batch | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "c7324aa2b6c800373664c327": {
   "key": "NO WINGS",
@@ -42369,10 +42369,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual harvest batch"
+  "note": "kind=upside-down via manual visual harvest batch | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "bd886fb9aa4183563bdd0624": {
   "key": "LYING ON THEIR SIDE",
@@ -42461,10 +42461,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual harvest batch"
+  "note": "kind=size via manual visual harvest batch | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "fa075b9cc61e9cba74fc41a7": {
   "key": "STRIPES",
@@ -45670,10 +45670,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual (tile2 menungging kanan, tile5 miring kiri); YOLO picks [1,8] salah, ranker [1,5] setengah"
+  "note": "kind=tilted via manual visual (tile2 menungging kanan, tile5 miring kiri); YOLO picks [1,8] salah, ranker [1,5] setengah | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "cfec100d148a435ce590d324": {
   "key": "STRIPES",
@@ -45693,10 +45693,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual (tile2 biru bergaris, tile7 hijau bergaris); FFT bot picks [7,1] salah di tile1"
+  "note": "kind=stripes via manual visual (tile2 biru bergaris, tile7 hijau bergaris); FFT bot picks [7,1] salah di tile1 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "698b0f84ae88ef964bc3788d": {
   "key": "STRIPES",
@@ -45854,10 +45854,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual harvest_next"
+  "note": "kind=no-wings via manual visual harvest_next | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "bddd97a74f6bdc488b1c7409": {
   "key": "NO WINGS",
@@ -45900,10 +45900,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual harvest_next"
+  "note": "kind=no-wings via manual visual harvest_next | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "0ecc7aa963ccd34007083237": {
   "key": "NO WINGS",
@@ -45923,10 +45923,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual harvest_next"
+  "note": "kind=no-wings via manual visual harvest_next | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "86b38390174ec26b17f6fa43": {
   "key": "NO WINGS",
@@ -46084,10 +46084,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual harvest_all"
+  "note": "kind=size via manual visual harvest_all | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "75d674b29341534a134ceb1c": {
   "key": "NOTHING ON THE HEAD",
@@ -46958,10 +46958,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx4"
+  "note": "kind=no-head-item via manual visual harvest_nx4 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "937caf02039f0205bdcd62ec": {
   "key": "NOTHING ON THE HEAD",
@@ -47096,10 +47096,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual harvest_nx5"
+  "note": "kind=upside-down via manual visual harvest_nx5 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "c5ee13c8787230c8fa0e8fc6": {
   "key": "BIGGEST and the SMALLEST",
@@ -47119,10 +47119,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual harvest_nx5"
+  "note": "kind=size via manual visual harvest_nx5 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "6937e6eca576bdcc3d99a24f": {
   "key": "UPSIDE DOWN",
@@ -47142,10 +47142,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual harvest_nx5"
+  "note": "kind=upside-down via manual visual harvest_nx5 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "5f44abc9801ea318350e1cdc": {
   "key": "LYING ON THEIR SIDE",
@@ -47165,10 +47165,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual harvest_nx5"
+  "note": "kind=tilted via manual visual harvest_nx5 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "9a50c04575fb6d5564c436a4": {
   "key": "UPSIDE DOWN",
@@ -47211,10 +47211,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual harvest_nx5"
+  "note": "kind=tilted via manual visual harvest_nx5 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "ac550533c497a96bd8c30be2": {
   "key": "LYING ON THEIR SIDE",
@@ -47234,10 +47234,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual harvest_nx5"
+  "note": "kind=tilted via manual visual harvest_nx5 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "aa946bd5fc2b2260fed83ee7": {
   "key": "UPSIDE DOWN",
@@ -47257,10 +47257,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual harvest_nx5"
+  "note": "kind=upside-down via manual visual harvest_nx5 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "7262620b5d58079b85bd19a2": {
   "key": "STRIPES",
@@ -47280,10 +47280,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual harvest_nx5"
+  "note": "kind=stripes via manual visual harvest_nx5 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "ef863eb455ac641a341340ed": {
   "key": "UPSIDE DOWN",
@@ -47326,10 +47326,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual harvest_nx5"
+  "note": "kind=upside-down via manual visual harvest_nx5 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "77fcfd931fcdae90fb060204": {
   "key": "BIGGEST and the SMALLEST",
@@ -47349,10 +47349,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual harvest_nx5"
+  "note": "kind=size via manual visual harvest_nx5 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "68fc4c1276197f71b9ce78ad": {
   "key": "BIGGEST and the SMALLEST",
@@ -47372,10 +47372,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual harvest_nx6"
+  "note": "kind=size via manual visual harvest_nx6 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "5632c06e0e8c52ef331f8093": {
   "key": "LYING ON THEIR SIDE",
@@ -47395,10 +47395,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual harvest_nx6"
+  "note": "kind=tilted via manual visual harvest_nx6 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "688007922819c64f456b638f": {
   "key": "STRIPES",
@@ -47418,10 +47418,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual harvest_nx6"
+  "note": "kind=stripes via manual visual harvest_nx6 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "c344d4759fb1848475ed1c29": {
   "key": "BIGGEST and the SMALLEST",
@@ -47441,10 +47441,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual harvest_nx6"
+  "note": "kind=size via manual visual harvest_nx6 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "74a88be5a64965c906737d50": {
   "key": "NO WINGS",
@@ -47625,10 +47625,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual harvest_nx6"
+  "note": "kind=size via manual visual harvest_nx6 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "22caee8bb27298aca32e8cb3": {
   "key": "BIGGEST and the SMALLEST",
@@ -47648,10 +47648,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual harvest_nx7"
+  "note": "kind=size via manual visual harvest_nx7 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "1d73245fa5027b9eecab9d60": {
   "key": "NOTHING ON THE HEAD",
@@ -47855,10 +47855,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual harvest_nx7"
+  "note": "kind=stripes via manual visual harvest_nx7 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "638169006137af735b4d80ed": {
   "key": "UPSIDE DOWN",
@@ -47924,10 +47924,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual harvest_nx8"
+  "note": "kind=size via manual visual harvest_nx8 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "819c53cef923cfdca4b94525": {
   "key": "STRIPES",
@@ -47947,10 +47947,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual harvest_nx8"
+  "note": "kind=stripes via manual visual harvest_nx8 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "f6fb4ab04bfc8d50a5f2e4d2": {
   "key": "NOTHING ON THE HEAD",
@@ -48177,10 +48177,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual harvest_nx8"
+  "note": "kind=upside-down via manual visual harvest_nx8 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "03d271172784ba4d95ddbd3f": {
   "key": "NO WINGS",
@@ -49925,10 +49925,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual harvest_nx10"
+  "note": "kind=no-wings via manual visual harvest_nx10 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "51673823095129cc4c7a3784": {
   "key": "STRIPES",
@@ -49948,10 +49948,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual harvest_nx10"
+  "note": "kind=stripes via manual visual harvest_nx10 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "74fe32b12d4577f09b0a058c": {
   "key": "STRIPES",
@@ -50132,10 +50132,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nothing (antena=tangkai dihitung aksesori)"
+  "note": "kind=no-head-item via manual visual harvest_nothing (antena=tangkai dihitung aksesori) | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "e66e807550237f9ed7eeee6c": {
   "key": "NOTHING ON THE HEAD",
@@ -50362,10 +50362,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nothing (definisi tangkai-antena=aksesori)"
+  "note": "kind=no-head-item via manual visual harvest_nothing (definisi tangkai-antena=aksesori) | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "a16336fb513ce12dd9969c03": {
   "key": "NOTHING ON THE HEAD",
@@ -50569,10 +50569,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx11 (antena=tangkai aksesori)"
+  "note": "kind=no-head-item via manual visual harvest_nx11 (antena=tangkai aksesori) | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "82af45ed6ff4066ce9cd2ae8": {
   "key": "NOTHING ON THE HEAD",
@@ -50753,10 +50753,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual harvest_nx12"
+  "note": "kind=stripes via manual visual harvest_nx12 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "028746f685b81ef55c30d1cb": {
   "key": "NOTHING ON THE HEAD",
@@ -50914,10 +50914,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual harvest_nx12"
+  "note": "kind=size via manual visual harvest_nx12 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "6dc2d8e918136172c48ae05b": {
   "key": "UPSIDE DOWN",
@@ -50937,10 +50937,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual harvest_nx12"
+  "note": "kind=upside-down via manual visual harvest_nx12 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "06e711de2ddcc5d8bd48f2fc": {
   "key": "UPSIDE DOWN",
@@ -50960,10 +50960,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual harvest_nx13"
+  "note": "kind=upside-down via manual visual harvest_nx13 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "e60212283801ba4155ca30bc": {
   "key": "NO WINGS",
@@ -51512,10 +51512,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual subagent: 3:wajah terbalik badan miring;8:kaki di atas spike rambut di bawah"
+  "note": "kind=upside-down via manual visual subagent: 3:wajah terbalik badan miring;8:kaki di atas spike rambut di bawah | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "672acb95a0f78cbd4dc122a3": {
   "key": "STRIPES",
@@ -51535,10 +51535,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual subagent: 4:garis horizontal ungu di badan;5:garis horizontal oranye-cokelat"
+  "note": "kind=stripes via manual visual subagent: 4:garis horizontal ungu di badan;5:garis horizontal oranye-cokelat | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "2936a63b915184da209447fd": {
   "key": "UPSIDE DOWN",
@@ -51558,10 +51558,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual subagent: 5:kaki di atas kepala di bawah;8:mulut di atas mata terbalik"
+  "note": "kind=upside-down via manual visual subagent: 5:kaki di atas kepala di bawah;8:mulut di atas mata terbalik | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "d532d12a47dcfccfda862b53": {
   "key": "STRIPES",
@@ -51581,10 +51581,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual subagent: 3:garis horizontal ungu;8:garis horizontal ungu"
+  "note": "kind=stripes via manual visual subagent: 3:garis horizontal ungu;8:garis horizontal ungu | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "8bb7b2d2befe7b7218b291aa": {
   "key": "STRIPES",
@@ -51604,10 +51604,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual subagent: 1:garis horizontal ungu;2:garis horizontal merah"
+  "note": "kind=stripes via manual visual subagent: 1:garis horizontal ungu;2:garis horizontal merah | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "ffe844b00c134e83f26f3c80": {
   "key": "NO WINGS",
@@ -51627,10 +51627,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual subagent: 4:tanpa sayap antena bola;5:tanpa sayap"
+  "note": "kind=no-wings via manual visual subagent: 4:tanpa sayap antena bola;5:tanpa sayap | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "c4efaf95c07b818e9dc9e413": {
   "key": "NOTHING ON THE HEAD",
@@ -51673,10 +51673,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual subagent: 2:kaki atas kepala bawah;5:kaki atas kepala bawah"
+  "note": "kind=upside-down via manual visual subagent: 2:kaki atas kepala bawah;5:kaki atas kepala bawah | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "1610c4e9d5fcb1cbdb1c66d9": {
   "key": "STRIPES",
@@ -51696,10 +51696,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual subagent: 1:garis horizontal ungu;8:garis horizontal hijau"
+  "note": "kind=stripes via manual visual subagent: 1:garis horizontal ungu;8:garis horizontal hijau | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "f028d9929a8e00bae1455216": {
   "key": "LYING ON THEIR SIDE",
@@ -51719,10 +51719,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual subagent: 5:berbaring menyamping horizontal;7:berbaring menyamping horizontal"
+  "note": "kind=tilted via manual visual subagent: 5:berbaring menyamping horizontal;7:berbaring menyamping horizontal | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "5e0d50b3642bd4dbf6093b28": {
   "key": "LYING ON THEIR SIDE",
@@ -51742,10 +51742,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual subagent: 1:berbaring menyamping antena kiri;8:berbaring menyamping tanduk kanan"
+  "note": "kind=tilted via manual visual subagent: 1:berbaring menyamping antena kiri;8:berbaring menyamping tanduk kanan | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "7075a1c9dd313e9454d7f59b": {
   "key": "UPSIDE DOWN",
@@ -51765,10 +51765,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual subagent: 1:tanduk di bawah antena di atas terbalik;3:mulut di atas mata antena-bola di bawah"
+  "note": "kind=upside-down via manual visual subagent: 1:tanduk di bawah antena di atas terbalik;3:mulut di atas mata antena-bola di bawah | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "93ff8aaf86b2ed7bebe32155": {
   "key": "STRIPES",
@@ -51788,10 +51788,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual subagent: 1:garis horizontal ungu;6:garis horizontal merah"
+  "note": "kind=stripes via manual visual subagent: 1:garis horizontal ungu;6:garis horizontal merah | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "56dcce386dabbeb178dadc59": {
   "key": "BIGGEST and the SMALLEST",
@@ -51811,10 +51811,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual subagent: 1:terbesar teal telinga panjang;7:terkecil biru mini"
+  "note": "kind=size via manual visual subagent: 1:terbesar teal telinga panjang;7:terkecil biru mini | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "ab5a676a8e83385bd20a352e": {
   "key": "STRIPES",
@@ -51834,10 +51834,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual subagent: 7:garis horizontal merah muda;8:garis horizontal oranye"
+  "note": "kind=stripes via manual visual subagent: 7:garis horizontal merah muda;8:garis horizontal oranye | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "edf409a3ac0dafba95cd5b7f": {
   "key": "NO WINGS",
@@ -51857,10 +51857,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual subagent: 2:tanpa sayap rambut ungu;5:tanpa sayap baling hijau"
+  "note": "kind=no-wings via manual visual subagent: 2:tanpa sayap rambut ungu;5:tanpa sayap baling hijau | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "6753439bc2e6aa48c1598691": {
   "key": "STRIPES",
@@ -51880,10 +51880,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual subagent: 1:garis horizontal ungu;4:garis horizontal ungu"
+  "note": "kind=stripes via manual visual subagent: 1:garis horizontal ungu;4:garis horizontal ungu | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "dbe96bf24a7dc1723b31c6c0": {
   "key": "BIGGEST and the SMALLEST",
@@ -51903,10 +51903,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual subagent: 4:terbesar teal antena;6:terkecil pink mini"
+  "note": "kind=size via manual visual subagent: 4:terbesar teal antena;6:terkecil pink mini | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "1d364d4e9c5b2904e8a47f2d": {
   "key": "LYING ON THEIR SIDE",
@@ -51926,10 +51926,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual subagent: 1:berbaring menyamping horizontal;7:berbaring menyamping horizontal"
+  "note": "kind=tilted via manual visual subagent: 1:berbaring menyamping horizontal;7:berbaring menyamping horizontal | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "9f3692219927a0cebad73196": {
   "key": "LYING ON THEIR SIDE",
@@ -51949,10 +51949,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual subagent: 4:berbaring menyamping horizontal;5:berbaring menyamping horizontal"
+  "note": "kind=tilted via manual visual subagent: 4:berbaring menyamping horizontal;5:berbaring menyamping horizontal | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "0d6ec20615d8c75cdff78686": {
   "key": "NOTHING ON THE HEAD",
@@ -51972,10 +51972,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 3:kepala polos teal;8:kepala polos merah"
+  "note": "kind=no-head-item via manual visual subagent: 3:kepala polos teal;8:kepala polos merah | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "1a903e9c0bd09c7d9cb8623c": {
   "key": "NO WINGS",
@@ -51995,10 +51995,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual subagent: 1:tanpa sayap rambut ungu;6:tanpa sayap antena biru"
+  "note": "kind=no-wings via manual visual subagent: 1:tanpa sayap rambut ungu;6:tanpa sayap antena biru | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "279af1931a81b3ce0cabed70": {
   "key": "UPSIDE DOWN",
@@ -52018,10 +52018,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual subagent: 2:kaki di atas terbalik;7:kaki di atas terbalik"
+  "note": "kind=upside-down via manual visual subagent: 2:kaki di atas terbalik;7:kaki di atas terbalik | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "44882ea9b7fb14337dbd4472": {
   "key": "BIGGEST and the SMALLEST",
@@ -52041,10 +52041,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual subagent: 1:terbesar hijau antena;8:terkecil teal mini"
+  "note": "kind=size via manual visual subagent: 1:terbesar hijau antena;8:terkecil teal mini | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "26ba5e9bd639a49453d1bb11": {
   "key": "LYING ON THEIR SIDE",
@@ -52064,10 +52064,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual subagent: 5:berbaring menyamping horizontal;6:berbaring menyamping horizontal"
+  "note": "kind=tilted via manual visual subagent: 5:berbaring menyamping horizontal;6:berbaring menyamping horizontal | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "a95693a7b19066a3133f9e8d": {
   "key": "BIGGEST and the SMALLEST",
@@ -52087,10 +52087,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual subagent: 1:terbesar merah bergaris;3:terkecil pink mini"
+  "note": "kind=size via manual visual subagent: 1:terbesar merah bergaris;3:terkecil pink mini | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "e4b81ff3944199cdfbafe80c": {
   "key": "NO WINGS",
@@ -52110,10 +52110,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual subagent: 1:tanpa sayap baling merah;3:tanpa sayap antena ungu"
+  "note": "kind=no-wings via manual visual subagent: 1:tanpa sayap baling merah;3:tanpa sayap antena ungu | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "4bd71667dd0b0f88576f2d75": {
   "key": "STRIPES",
@@ -52133,10 +52133,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual subagent: 3:garis horizontal biru;8:garis horizontal ungu"
+  "note": "kind=stripes via manual visual subagent: 3:garis horizontal biru;8:garis horizontal ungu | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "76762c23e05e912492bacfcf": {
   "key": "UPSIDE DOWN",
@@ -52156,10 +52156,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual subagent: 4:kaki di atas terbalik;7:kaki di atas terbalik"
+  "note": "kind=upside-down via manual visual subagent: 4:kaki di atas terbalik;7:kaki di atas terbalik | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "be3e24168d91d4439b925fc3": {
   "key": "LYING ON THEIR SIDE",
@@ -52202,10 +52202,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual subagent: 3:kaki di atas terbalik;4:rambut di bawah terbalik"
+  "note": "kind=upside-down via manual visual subagent: 3:kaki di atas terbalik;4:rambut di bawah terbalik | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "e01e25628c8b38eb6fa93b05": {
   "key": "LYING ON THEIR SIDE",
@@ -52225,10 +52225,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual subagent: 2:berbaring menyamping horizontal;7:berbaring menyamping horizontal"
+  "note": "kind=tilted via manual visual subagent: 2:berbaring menyamping horizontal;7:berbaring menyamping horizontal | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "d5e8275ea2fed6b172b4dcad": {
   "key": "BIGGEST and the SMALLEST",
@@ -52248,10 +52248,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual subagent: 5:terbesar ungu telinga panjang;1:terkecil merah mini"
+  "note": "kind=size via manual visual subagent: 5:terbesar ungu telinga panjang;1:terkecil merah mini | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "9d29d6664fd80c74d93c0f42": {
   "key": "LYING ON THEIR SIDE",
@@ -52271,10 +52271,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual subagent: 4:berbaring menyamping horizontal;5:berbaring menyamping horizontal"
+  "note": "kind=tilted via manual visual subagent: 4:berbaring menyamping horizontal;5:berbaring menyamping horizontal | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "73699dc03db143d2ca1f403d": {
   "key": "NO WINGS",
@@ -52294,10 +52294,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual subagent: 3:tanpa sayap telinga panjang;4:tanpa sayap telinga panjang"
+  "note": "kind=no-wings via manual visual subagent: 3:tanpa sayap telinga panjang;4:tanpa sayap telinga panjang | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "2130f7d6959a2f00abd7e8d7": {
   "key": "UPSIDE DOWN",
@@ -52317,10 +52317,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual subagent: 4:kaki di atas terbalik;8:balik-baling di bawah terbalik"
+  "note": "kind=upside-down via manual visual subagent: 4:kaki di atas terbalik;8:balik-baling di bawah terbalik | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "47dbcbdf5abda804796fc952": {
   "key": "UPSIDE DOWN",
@@ -52340,10 +52340,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual subagent: 1:kaki di atas rambut di bawah;8:kaki di atas telinga di bawah"
+  "note": "kind=upside-down via manual visual subagent: 1:kaki di atas rambut di bawah;8:kaki di atas telinga di bawah | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "e076b538145aa55092aa2688": {
   "key": "NO WINGS",
@@ -52363,10 +52363,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual subagent: 7:tanpa sayap telinga panjang;8:tanpa sayap tanduk"
+  "note": "kind=no-wings via manual visual subagent: 7:tanpa sayap telinga panjang;8:tanpa sayap tanduk | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "ddd7def67fc2946cd4d6496a": {
   "key": "NO WINGS",
@@ -52386,10 +52386,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual subagent: 1:tanpa sayap tanduk teal;6:tanpa sayap merah polos"
+  "note": "kind=no-wings via manual visual subagent: 1:tanpa sayap tanduk teal;6:tanpa sayap merah polos | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "c71ea637adbaee2dd94d54f2": {
   "key": "STRIPES",
@@ -52409,10 +52409,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual subagent: 3:garis horizontal kuning;4:garis horizontal pink"
+  "note": "kind=stripes via manual visual subagent: 3:garis horizontal kuning;4:garis horizontal pink | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "3dc1d0e5710c5bb9b3f69bbb": {
   "key": "BIGGEST and the SMALLEST",
@@ -52432,10 +52432,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual subagent: 8:terbesar hijau;7:terkecil oranye mini"
+  "note": "kind=size via manual visual subagent: 8:terbesar hijau;7:terkecil oranye mini | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "123d77c007510c64c7c0e91e": {
   "key": "UPSIDE DOWN",
@@ -52455,10 +52455,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual subagent: 2:kaki di atas terbalik;6:kaki di atas rambut di bawah"
+  "note": "kind=upside-down via manual visual subagent: 2:kaki di atas terbalik;6:kaki di atas rambut di bawah | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "e2b9b66b484bd5c306a708a2": {
   "key": "NO WINGS",
@@ -52478,10 +52478,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual subagent: 1:tanpa sayap rambut pink;6:tanpa sayap tanduk oranye"
+  "note": "kind=no-wings via manual visual subagent: 1:tanpa sayap rambut pink;6:tanpa sayap tanduk oranye | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "407a53d0044794d07d5c06f9": {
   "key": "NO WINGS",
@@ -52501,10 +52501,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual subagent: 1:tanpa sayap pink polos;6:tanpa sayap baling kuning"
+  "note": "kind=no-wings via manual visual subagent: 1:tanpa sayap pink polos;6:tanpa sayap baling kuning | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "c5f83bc3549853d11ab3fa33": {
   "key": "NOTHING ON THE HEAD",
@@ -52570,10 +52570,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual subagent: 1:kaki atas rambut merah bawah;7:batang kaki atas telinga bawah mulut di atas mata"
+  "note": "kind=upside-down via manual visual subagent: 1:kaki atas rambut merah bawah;7:batang kaki atas telinga bawah mulut di atas mata | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "9e6af6408d3b64518dfa198b": {
   "key": "NO WINGS",
@@ -52593,10 +52593,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual subagent: 4:merah kecil tanpa sayap;7:oranye baling tanpa sayap"
+  "note": "kind=no-wings via manual visual subagent: 4:merah kecil tanpa sayap;7:oranye baling tanpa sayap | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "7b2dcfb69da3259dba14f72c": {
   "key": "LYING ON THEIR SIDE",
@@ -52616,10 +52616,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual subagent: 1:sayap atas-bawah wajah miring;3:rambut kiri mata vertikal"
+  "note": "kind=tilted via manual visual subagent: 1:sayap atas-bawah wajah miring;3:rambut kiri mata vertikal | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "b4c405124d9bd6b7c626a7f7": {
   "key": "NO WINGS",
@@ -52639,10 +52639,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual subagent: 3:merah garis tanpa sayap;5:ungu tanduk tanpa sayap"
+  "note": "kind=no-wings via manual visual subagent: 3:merah garis tanpa sayap;5:ungu tanduk tanpa sayap | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "c02cb42fb5d3254d7a897a9a": {
   "key": "NO WINGS",
@@ -52662,10 +52662,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual subagent: 6:bulat merah tanpa sayap;8:hijau tanpa sayap"
+  "note": "kind=no-wings via manual visual subagent: 6:bulat merah tanpa sayap;8:hijau tanpa sayap | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "006f0bcaf6aff231faeb5eb2": {
   "key": "NO WINGS",
@@ -52685,10 +52685,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual subagent: 6:biru rambut merah tanpa sayap;8:ungu telinga tanpa sayap"
+  "note": "kind=no-wings via manual visual subagent: 6:biru rambut merah tanpa sayap;8:ungu telinga tanpa sayap | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "a06950202124429ab10334ba": {
   "key": "LYING ON THEIR SIDE",
@@ -52708,10 +52708,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual subagent: 6:kuning sayap atas-bawah mata vertikal;7:ungu sayap atas-bawah mata vertikal"
+  "note": "kind=tilted via manual visual subagent: 6:kuning sayap atas-bawah mata vertikal;7:ungu sayap atas-bawah mata vertikal | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "28613013bfe24101714160d1": {
   "key": "BIGGEST and the SMALLEST",
@@ -52731,10 +52731,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual subagent: 3:terkecil merah mungil;6:terbesar hijau"
+  "note": "kind=size via manual visual subagent: 3:terkecil merah mungil;6:terbesar hijau | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "d0281609df7e19ed7b0ee94e": {
   "key": "BIGGEST and the SMALLEST",
@@ -52754,10 +52754,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual subagent: 1:terbesar merah tinggi;4:terkecil hijau mungil"
+  "note": "kind=size via manual visual subagent: 1:terbesar merah tinggi;4:terkecil hijau mungil | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "47bcdc010de09b40efbe1c1f": {
   "key": "NO WINGS",
@@ -52777,10 +52777,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual subagent: 3:pink baling tanpa sayap;6:hijau tanduk tanpa sayap"
+  "note": "kind=no-wings via manual visual subagent: 3:pink baling tanpa sayap;6:hijau tanduk tanpa sayap | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "805baa65560ab733ee8ade42": {
   "key": "UPSIDE DOWN",
@@ -52800,10 +52800,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual subagent: 2:kaki batang atas mulut di atas mata;4:tangan atas rambut merah bawah"
+  "note": "kind=upside-down via manual visual subagent: 2:kaki batang atas mulut di atas mata;4:tangan atas rambut merah bawah | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "304ecdf599e4e58ad637cbe8": {
   "key": "BIGGEST and the SMALLEST",
@@ -52823,10 +52823,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual subagent: 7:terkecil kuning mungil;8:terbesar biru besar"
+  "note": "kind=size via manual visual subagent: 7:terkecil kuning mungil;8:terbesar biru besar | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "f59a54b029b73bdf24ebccd2": {
   "key": "NO WINGS",
@@ -52846,10 +52846,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual subagent: 3:merah bulat tanpa sayap;7:pink antena bola tanpa sayap"
+  "note": "kind=no-wings via manual visual subagent: 3:merah bulat tanpa sayap;7:pink antena bola tanpa sayap | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "4320dc0af7f1071f00f7ba78": {
   "key": "NO WINGS",
@@ -52869,10 +52869,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual subagent: 2:ungu tanpa sayap;7:hijau tanduk tanpa sayap"
+  "note": "kind=no-wings via manual visual subagent: 2:ungu tanpa sayap;7:hijau tanduk tanpa sayap | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "981bb78cb43c227d7c10a247": {
   "key": "NO WINGS",
@@ -52892,10 +52892,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual subagent: 1:merah tanpa sayap;3:ungu tanduk tanpa sayap"
+  "note": "kind=no-wings via manual visual subagent: 1:merah tanpa sayap;3:ungu tanduk tanpa sayap | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "0c1c0bfe1f0552d794356bb2": {
   "key": "BIGGEST and the SMALLEST",
@@ -52915,10 +52915,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual subagent: 1:terkecil kuning mungil;5:terbesar ungu tanduk"
+  "note": "kind=size via manual visual subagent: 1:terkecil kuning mungil;5:terbesar ungu tanduk | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "c287152b903a4574405e1c85": {
   "key": "LYING ON THEIR SIDE",
@@ -52938,10 +52938,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual subagent: 6:pink horizontal menyamping;8:oranye sayap atas-bawah miring"
+  "note": "kind=tilted via manual visual subagent: 6:pink horizontal menyamping;8:oranye sayap atas-bawah miring | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "fdd3683100b7e9d457de172a": {
   "key": "LYING ON THEIR SIDE",
@@ -52961,10 +52961,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual subagent: 1:ungu garis sayap/telinga tegak ke samping;8:biru sayap atas-bawah tegak ke samping"
+  "note": "kind=tilted via manual visual subagent: 1:ungu garis sayap/telinga tegak ke samping;8:biru sayap atas-bawah tegak ke samping | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "e6294b25f611b987ccc5a60c": {
   "key": "STRIPES",
@@ -53030,10 +53030,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual subagent: 4:teal baling tanpa sayap;8:hijau baling tanpa sayap"
+  "note": "kind=no-wings via manual visual subagent: 4:teal baling tanpa sayap;8:hijau baling tanpa sayap | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "7b36f827cafe32219bb052fd": {
   "key": "NOTHING ON THE HEAD",
@@ -53191,10 +53191,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 7:teal garis kepala polos;8:kuning kepala polos"
+  "note": "kind=no-head-item via manual visual subagent: 7:teal garis kepala polos;8:kuning kepala polos | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "f0524e1e3cb35ab0ce066a43": {
   "key": "NOTHING ON THE HEAD",
@@ -53283,10 +53283,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 1:ungu kepala polos sayap pink;2:biru kepala polos sayap putih"
+  "note": "kind=no-head-item via manual visual subagent: 1:ungu kepala polos sayap pink;2:biru kepala polos sayap putih | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "ed177a0703592154dc32da30": {
   "key": "LYING ON THEIR SIDE",
@@ -53306,10 +53306,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual subagent: 4:merah sayap atas-bawah wajah miring;5:merah sayap atas-bawah mata vertikal"
+  "note": "kind=tilted via manual visual subagent: 4:merah sayap atas-bawah wajah miring;5:merah sayap atas-bawah mata vertikal | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "efb50317af7e4f1e83e4784c": {
   "key": "NOTHING ON THE HEAD",
@@ -53398,10 +53398,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 1:pink kepala polos;8:hijau kepala polos sayap pink"
+  "note": "kind=no-head-item via manual visual subagent: 1:pink kepala polos;8:hijau kepala polos sayap pink | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "3b6331803fda593e2b7b42cf": {
   "key": "NOTHING ON THE HEAD",
@@ -53421,10 +53421,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 2:oranye kepala polos sayap ungu;5:biru kepala polos sayap ungu"
+  "note": "kind=no-head-item via manual visual subagent: 2:oranye kepala polos sayap ungu;5:biru kepala polos sayap ungu | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "63c6e8c6263459cd2aea464c": {
   "key": "NOTHING ON THE HEAD",
@@ -53536,10 +53536,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 5:ungu kepala polos sayap pink;7:ungu kecil kepala polos"
+  "note": "kind=no-head-item via manual visual subagent: 5:ungu kepala polos sayap pink;7:ungu kecil kepala polos | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "507d80c4f2d117e66bbc8a54": {
   "key": "NOTHING ON THE HEAD",
@@ -53559,10 +53559,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 2:merah kepala polos sayap ungu;7:ungu kepala polos sayap putih"
+  "note": "kind=no-head-item via manual visual subagent: 2:merah kepala polos sayap ungu;7:ungu kepala polos sayap putih | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "9ad4357dcc2fe3ce25516075": {
   "key": "NOTHING ON THE HEAD",
@@ -53674,10 +53674,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 1:ungu kepala polos;3:pink kepala polos"
+  "note": "kind=no-head-item via manual visual subagent: 1:ungu kepala polos;3:pink kepala polos | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "5b1c2bfa8c72c80aa2691e55": {
   "key": "NOTHING ON THE HEAD",
@@ -53697,10 +53697,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 2:ungu kepala polos;8:teal lebar kepala polos sayap pink"
+  "note": "kind=no-head-item via manual visual subagent: 2:ungu kepala polos;8:teal lebar kepala polos sayap pink | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "8c036c46b9c4e66f863775ed": {
   "key": "NOTHING ON THE HEAD",
@@ -53812,10 +53812,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 2:teal lebar kepala polos sayap ungu;6:ungu kepala polos"
+  "note": "kind=no-head-item via manual visual subagent: 2:teal lebar kepala polos sayap ungu;6:ungu kepala polos | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "44816b7c76637a244baaf2b5": {
   "key": "NOTHING ON THE HEAD",
@@ -53835,10 +53835,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 4:teal lebar kepala polos sayap putih;6:biru lebar kepala polos sayap pink"
+  "note": "kind=no-head-item via manual visual subagent: 4:teal lebar kepala polos sayap putih;6:biru lebar kepala polos sayap pink | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "3caca04047ead64cc75f7d13": {
   "key": "NOTHING ON THE HEAD",
@@ -53858,10 +53858,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 5:biru kepala polos sayap ungu;6:ungu kepala polos"
+  "note": "kind=no-head-item via manual visual subagent: 5:biru kepala polos sayap ungu;6:ungu kepala polos | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "eb84f01df5e654812cf0a923": {
   "key": "NOTHING ON THE HEAD",
@@ -53904,10 +53904,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 4:oranye kepala polos;6:merah kepala polos sayap biru"
+  "note": "kind=no-head-item via manual visual subagent: 4:oranye kepala polos;6:merah kepala polos sayap biru | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "a4e75334d2d36cbb15a6253e": {
   "key": "NOTHING ON THE HEAD",
@@ -54111,10 +54111,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 4:merah kepala polos;5:biru lebar kepala polos sayap pink"
+  "note": "kind=no-head-item via manual visual subagent: 4:merah kepala polos;5:biru lebar kepala polos sayap pink | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "1f118cbc2ad6cfdda8461136": {
   "key": "NOTHING ON THE HEAD",
