@@ -57,6 +57,10 @@ ARCHIVE_KINDS_OK = {"size", "upside-down", "tilted", "stripes",
 # try again (saldo ada) -> ulangi coin sama. Popup Toast.fire:
 # success "has been send", warning "does not have sufficient funds
 # for this transaction" (LTC/SOL kosong terbukti 11/12).
+_ANDROID_UA = ("Mozilla/5.0 (Linux; Android 12; M2010J19SG "
+             "Build/SKQ1.211202.001; wv) AppleWebKit/537.36 "
+             "(KHTML, like Gecko) Version/4.0 Chrome/158.0.8127.92 "
+             "Mobile Safari/537.36")
 COIN_FALLBACK_ORDER = ["ltc", "sol", "eth", "bnb", "dash", "usdt",
                        "doge", "ton", "zec", "trx", "fey", "dgb",
                        "bch", "pepe", "trump", "xrp", "pol", "ada",
@@ -509,6 +513,163 @@ class GamerleeBot:
             _log(f"gamerlee: cloudscraper gagal {str(e)[:100]}", "WRN")
             return None
 
+    def _direct_login(self):
+        """Login langsung POST /arena/access/enter: form loginForm +
+        token fresh /jnr/fresh + dv fingerprint + uid visitor stabil
+        per akun + private_ip. Browser hanya untuk CF block.
+        True bila /play/ltc terverifikasi login (rwForm + logout)."""
+        _email = os.environ.get("GAMERLEE_EMAIL", self.email)
+        self._impersonate_override = "chrome150"
+        try:
+            self.sess.headers["User-Agent"] = _ANDROID_UA
+        except Exception:
+            pass
+        for _attempt in range(2):
+            _r = self._request("GET", "https://gamerlee.com/", timeout=40)
+            _h = _r.text or ""
+            if _r.status_code != 200 or "just a moment" in _h.lower():
+                if _attempt == 0 and self._browser_cf_clearance():
+                    continue
+                _log("gamerlee: direct login home kena CF", "WRN")
+                return False
+            _fm = re.search(r'<form[^>]*id="loginForm"[^>]*>(.*?)</form>',
+                            _h, re.S | re.I)
+            if not _fm:
+                _t = self._request("GET", "https://gamerlee.com/play/ltc",
+                                   timeout=40).text or ""
+                _low = _t.lower()
+                if "logout" in _low and ("rwform" in _low or
+                                         "faucet ltc" in _low):
+                    self._save_session()
+                    return True
+                _log("gamerlee: direct login form tidak ketemu", "WRN")
+                return False
+            _f = {}
+            for _tag in re.findall(r"<input[^>]*>", _fm.group(1)):
+                _nm = re.search(r'name="([^"]+)"', _tag)
+                _vm = re.search(r'value="([^"]*)"', _tag)
+                if _nm:
+                    _f[_nm.group(1)] = _vm.group(1) if _vm else ""
+            try:
+                _fr = self._request(
+                    "GET", "https://gamerlee.com/jnr/fresh?_=1", timeout=30,
+                    headers={"X-Requested-With": "XMLHttpRequest"})
+                _j = json.loads(_fr.text or "{}")
+                if _j.get("ok") and _j.get("f") and _j.get("n"):
+                    _f[_j["f"]] = _j["n"]
+            except Exception:
+                pass
+            _f["fp_email"] = _email
+            _f["dv"] = make_dv()
+            _f["uid"] = base64.b64encode(
+                hashlib.md5(_email.encode()).digest()).decode(
+                ).replace("=", "")[:32]
+            _f["private_ip"] = "192.168.1.10"
+            _f["website_url"] = ""
+            _r2 = self._request(
+                "POST", "https://gamerlee.com/arena/access/enter", data=_f,
+                timeout=40, headers={"Referer": "https://gamerlee.com/"})
+            _toasts = " ".join(re.findall(
+                r"Toast\.fire\(\s*\{(.{0,400}?)\}\s*\)",
+                _r2.text or "", re.S)).lower()
+            if "banned" in _toasts and "multi-account" in _toasts:
+                _log("gamerlee: direct login DITOLAK ban multi-account "
+                     "(IP/device ini)", "ALERT")
+                return False
+            _t = self._request("GET", "https://gamerlee.com/play/ltc",
+                               timeout=40).text or ""
+            _low = _t.lower()
+            if "logout" in _low and ("rwform" in _low or
+                                     "faucet ltc" in _low) and \
+                    "just a moment" not in _low:
+                self._save_session()
+                _log("gamerlee: direct login OK "
+                     "(POST /arena/access/enter)", "OK")
+                return True
+            if "browser verification failed" in _toasts:
+                _log("gamerlee: direct login verifikasi browser gagal",
+                     "WRN")
+            else:
+                _log("gamerlee: direct login belum terverifikasi", "WRN")
+            return False
+        return False
+
+    def _browser_cf_clearance(self):
+        """Hanya selesaikan CF challenge via Chromium headful, export
+        cookie cf_* ke sesi. Tanpa login. Gagal -> False."""
+        if os.environ.get("GAMERLEE_HEADLESS_LOGIN", "1") == "0":
+            return False
+        driver = None
+        try:
+            from selenium import webdriver
+            from selenium.webdriver.chrome.options import Options
+            opts = Options()
+            opts.add_argument("--no-sandbox")
+            opts.add_argument("--disable-dev-shm-usage")
+            opts.add_argument("--disable-gpu")
+            opts.add_argument("--window-size=1280,900")
+            opts.add_argument("--disable-blink-features=AutomationControlled")
+            opts.add_argument("--disable-blink-features=AutomationControlled")
+            if os.environ.get("GAMERLEE_HEADLESS", "0") == "1":
+                opts.add_argument("--headless=new")
+            elif not os.environ.get("DISPLAY"):
+                try:
+                    import subprocess as _sp
+                    _sp.Popen(["Xvfb", ":99", "-screen", "0",
+                               "1280x900x24"], stdout=_sp.DEVNULL,
+                              stderr=_sp.DEVNULL)
+                    os.environ["DISPLAY"] = ":99"
+                    time.sleep(2)
+                except Exception:
+                    pass
+            driver = webdriver.Chrome(options=opts)
+            try:
+                driver.execute_cdp_cmd(
+                    "Page.addScriptToEvaluateOnNewDocument",
+                    {"source": "Object.defineProperty(navigator,"
+                     "'webdriver',{get:()=>undefined});"})
+            except Exception:
+                pass
+            driver.set_page_load_timeout(90)
+            driver.get("https://gamerlee.com/")
+            _t0 = time.time()
+            while time.time() - _t0 < 120:
+                _title = ""
+                try:
+                    _title = (driver.title or "").lower()
+                except Exception:
+                    pass
+                _cks = {}
+                try:
+                    _cks = {c.get("name"): c.get("value")
+                            for c in driver.get_cookies()}
+                except Exception:
+                    pass
+                if "just a moment" not in _title and \
+                        "checking" not in _title and \
+                        _cks.get("cf_clearance"):
+                    for _k, _v in _cks.items():
+                        if _k.startswith("cf_"):
+                            try:
+                                self.sess.cookies.set(_k, _v)
+                            except Exception:
+                                pass
+                    self._save_session()
+                    _log("gamerlee: browser CF clearance OK", "OK")
+                    return True
+                time.sleep(3)
+            _log("gamerlee: browser CF clearance timeout", "WRN")
+            return False
+        except Exception as e:
+            _log(f"gamerlee: browser CF gagal: {str(e)[:110]}", "WRN")
+            return False
+        finally:
+            if driver is not None:
+                try:
+                    driver.quit()
+                except Exception:
+                    pass
+
     def _headless_login(self):
         """Login/CF via Chromium headless (Railway): tunggu challenge
         selesai, isi form login email (+password env GAMERLEE_PASSWORD
@@ -535,7 +696,6 @@ class GamerleeBot:
             _ua = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) "
                    "AppleWebKit/537.36 (KHTML, like Gecko) "
                    "Chrome/131.0.0.0 Safari/537.36")
-            opts.add_argument(f"--user-agent={_ua}")
             if os.environ.get("GAMERLEE_HEADLESS", "0") != "1" and \
                     not os.environ.get("DISPLAY"):
                 try:
@@ -548,6 +708,13 @@ class GamerleeBot:
                 except Exception:
                     pass
             driver = webdriver.Chrome(options=opts)
+            try:
+                driver.execute_cdp_cmd(
+                    "Page.addScriptToEvaluateOnNewDocument",
+                    {"source": "Object.defineProperty(navigator,"
+                     "'webdriver',{get:()=>undefined});"})
+            except Exception:
+                pass
             driver.set_page_load_timeout(90)
             _log("gamerlee: headless login mulai (Chromium)", "WRN")
             driver.get("https://gamerlee.com/")
@@ -659,6 +826,18 @@ class GamerleeBot:
                             break
                 except Exception:
                     pass
+            try:
+                _t0 = time.time()
+                while time.time() - _t0 < 6:
+                    _dvv = driver.execute_script(
+                        "var d=document.querySelector('input[name=\"dv\"]');"
+                        "var u=document.querySelector('input[name=\"uid\"]');"
+                        "return [d?d.value:'', u?u.value:''];")
+                    if _dvv and _dvv[0] and _dvv[1]:
+                        break
+                    time.sleep(0.5)
+            except Exception:
+                pass
             _clicked = False
             try:
                 _form = _inp.find_element(By.XPATH, "./ancestor::form[1]")
@@ -717,7 +896,7 @@ class GamerleeBot:
             _ua2 = driver.execute_script(
                 "return navigator.userAgent") or _ua
             _snap = {"ua": _ua2, "cookies": _cookies,
-                     "imp": "chrome131", "proxy": None,
+                     "imp": "chrome150", "proxy": None,
                      "saved_at": int(time.time())}
             with open(GAMERLEE_AUTH_JSON, "w") as f:
                 json.dump(_snap, f, indent=1)
@@ -2924,7 +3103,7 @@ class GamerleeBot:
                               timeout=40)
             h = r.text or ""
             if r.status_code != 200 or "just a moment" in h.lower():
-                if not _relogin_tried and self._headless_login():
+                if not _relogin_tried and self._browser_cf_clearance():
                     _relogin_tried = True
                     continue
                 _log("gamerlee: clearance mati (403) — headless login "
@@ -2957,10 +3136,8 @@ class GamerleeBot:
                     # 1) Login biasa pakai curl dulu (tanpa browser).
                     #    Berhasil -> langsung lanjut, tidak perlu
                     #    Seledroid/worker lokal sama sekali.
-                    if self._curl_login(
-                            "https://gamerlee.com/play/ltc"):
+                    if self._direct_login():
                         continue
-                    # 2) Baru browser lokal persisten.
                     if self._headless_login():
                         continue
                     if self._local_browser_cf_refresh(
