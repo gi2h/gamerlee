@@ -3170,7 +3170,7 @@ class GamerleeBot:
                     except Exception as _e:
                         _log(f"gamerlee yt_refill error "
                              f"{str(_e)[:120]}", "WRN")
-                    return 300
+                    return 60
                 if "ad blocker" in h.lower():
                     _log("gamerlee: adblock gate — bypass bait/asyncjs", "WRN")
                     self._adblock_bypass(h)

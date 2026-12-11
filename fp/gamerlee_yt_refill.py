@@ -81,7 +81,7 @@ def make_session():
 def yg_check(s):
     try:
         r = s.get("https://gamerlee.com/arena/rewards/yg_check",
-                  timeout=40)
+                  timeout=12)
         return r.json()
     except Exception as e:
         return {"error": str(e)[:140]}
@@ -106,7 +106,7 @@ def main():
         if "error" not in st:
             break
         log(f"yg_check gagal try{_try+1}: {st.get('error')}")
-        time.sleep(5)
+        time.sleep(2)
     log(f"awal yg_check -> {st}")
     if st.get("need") is False:
         log("tidak perlu refill")
@@ -120,12 +120,12 @@ def main():
     for _try in range(3):
         try:
             page_text = s.get("https://gamerlee.com/arena/youtube",
-                              timeout=40).text or ""
+                              timeout=15).text or ""
             if page_text:
                 break
         except Exception as e:
             log(f"page fetch gagal try{_try+1}: {str(e)[:110]}")
-        time.sleep(5)
+        time.sleep(2)
     if not page_text:
         print("RESULT " + json.dumps(
             {"refilled": False, "error": "page_timeout"}))
@@ -208,7 +208,7 @@ def main():
                     s.headers.pop("X-Requested-With", None)
                     try:
                         r = s.get("https://gamerlee.com/play/ltc",
-                                  timeout=40)
+                                  timeout=15)
                         has_form = "rwForm" in (r.text or "")
                     except Exception:
                         has_form = False
