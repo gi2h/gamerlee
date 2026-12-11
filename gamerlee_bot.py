@@ -80,7 +80,7 @@ def _mask_proxy(u):
 # GAMERLEE_GATE_MODE=auto only after the v4 model passes the label audit.
 GATE_MODE = os.environ.get("GAMERLEE_GATE_MODE", "manual").strip().lower()
 MANUAL_GATE = GATE_MODE != "auto"
-YOLO_ONNX_PATH = f"{HOME}/fp/yolo_runs/monster_v5bw/weights/best.onnx"
+YOLO_ONNX_PATH = f"{HOME}/fp/yolo_runs/monster_v8bw/weights/best.onnx"
 YOLO_IMGSZ = 512
 YOLO_CONF = 0.25
 YOLO_BW_MODE = True  # v5bw dilatih BW dinamis; inferensi wajib BW sama
