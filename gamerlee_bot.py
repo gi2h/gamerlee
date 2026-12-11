@@ -567,8 +567,13 @@ class GamerleeBot:
             _sel = ("input[name='fp_email'], input[name='email'], "
                     "input[name='wallet'], input[type='email']")
             _inp = None
-            for _try_i in range(6):
-                for _el in driver.find_elements(By.CSS_SELECTOR, _sel):
+            _cands = []
+            for _try_i in range(5):
+                try:
+                    _cands = driver.find_elements(By.CSS_SELECTOR, _sel)
+                except Exception:
+                    _cands = []
+                for _el in _cands:
                     try:
                         if _el.is_displayed() and _el.is_enabled():
                             _inp = _el
@@ -578,17 +583,34 @@ class GamerleeBot:
                 if _inp is not None:
                     break
                 try:
-                    _lk = driver.find_element(
-                        By.XPATH,
-                        "//a[contains(@href,'login') or "
-                        "contains(.,'Login') or contains(.,'Masuk')]")
-                    driver.execute_script("arguments[0].click();", _lk)
+                    driver.execute_script(
+                        "var els=document.querySelectorAll('a,button');"
+                        "for(var i=0;i<els.length;i++){var e=els[i];"
+                        "var t=((e.textContent||'')+' '+"
+                        "(e.getAttribute('href')||'')+' '+"
+                        "(e.getAttribute('title')||'')).toLowerCase();"
+                        "if(t.indexOf('login')>=0||"
+                        "t.indexOf('sign in')>=0||"
+                        "t.indexOf('masuk')>=0){e.click();return true;}}"
+                        "return false;")
                 except Exception:
                     pass
                 time.sleep(3)
+            if _inp is None and _cands:
+                try:
+                    driver.execute_script(
+                        "var e=arguments[0];var n=e;"
+                        "while(n){if(n.style)n.style.display='block';"
+                        "if(n.classList)n.classList.remove('hidden');"
+                        "n=n.parentElement;}", _cands[0])
+                    time.sleep(1)
+                    if _cands[0].is_displayed():
+                        _inp = _cands[0]
+                except Exception:
+                    pass
             if _inp is None:
                 _dbg = []
-                for _e2 in driver.find_elements(By.TAG_NAME, "input")[:8]:
+                for _e2 in driver.find_elements(By.TAG_NAME, "input")[:20]:
                     try:
                         _dbg.append(
                             f"{_e2.get_attribute('type')}/"
