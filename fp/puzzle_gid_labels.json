@@ -42231,17 +42231,17 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item votes={1: ['n'], 2: ['h', 'w'], 3: ['h', 'w'], 4: ['h', 'w'], 5: ['h'], 6: ['n'], 7: ['h'], 8: ['h']}"
+  "note": "kind=no-head-item votes={1: ['n'], 2: ['h', 'w'], 3: ['h', 'w'], 4: ['h', 'w'], 5: ['h'], 6: ['n'], 7: ['h'], 8: ['h']} | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "22b37d7f4f5b14c6ad701aef": {
   "key": "NO WINGS",
   "need": 2,
   "target_boxes": [
    0,
-   6
+   2
   ],
   "target_points": [
    [
@@ -42250,37 +42250,37 @@
    ],
    [
     0.625,
-    0.75
+    0.25
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual harvest batch"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 7] salah -> visual ulang [1, 3] (aturan 1-atribut). evidence: 1:N 2:W(butterfly) 3:N 4:W(feather) 5:W(bat) 6:W(butterfly) 7:W(bat) 8:W(butterfly)"
  },
  "214b6da823f635eaede5aa7d": {
   "key": "LYING ON THEIR SIDE",
   "need": 2,
   "target_boxes": [
-   6,
-   1
+   4,
+   5
   ],
   "target_points": [
    [
-    0.625,
+    0.125,
     0.75
    ],
    [
     0.375,
-    0.25
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual harvest batch"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 7] salah -> visual ulang [5, 6] (aturan 1-atribut). evidence: 1:S-standing 2:S-standing 3:S-standing 4:S-standing 5:L-lying 6:L-lying 7:S-standing 8:S-standing"
  },
  "72dda1a99517ced614301d44": {
   "key": "BIGGEST and the SMALLEST",
@@ -42309,12 +42309,12 @@
   "key": "NO WINGS",
   "need": 2,
   "target_boxes": [
-   2,
+   3,
    6
   ],
   "target_points": [
    [
-    0.625,
+    0.875,
     0.25
    ],
    [
@@ -42323,33 +42323,33 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual harvest batch"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 7] salah -> visual ulang [4, 7] (aturan 1-atribut). evidence: 1:W-pink-butterfly 2:W-batwing 3:W-white-feather 4:N-none 5:W-batwing 6:W-batwing 7:N-none 8:W-white-feather"
  },
  "72007b38c7bcaee1a0fc8e42": {
   "key": "STRIPES",
   "need": 2,
   "target_boxes": [
-   1,
-   4
+   0,
+   2
   ],
   "target_points": [
    [
-    0.375,
+    0.125,
     0.25
    ],
    [
-    0.125,
-    0.75
+    0.625,
+    0.25
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual harvest batch"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 5] salah -> visual ulang [1, 3] (aturan 1-atribut). evidence: 1:T-body-stripes 2:P-spotted 3:T-body-stripes 4:P-plain 5:P-plain 6:P-spotted 7:P-spotted 8:P-plain"
  },
  "3b4432f5d17ffc23839cf15a": {
   "key": "UPSIDE DOWN",
@@ -42379,6 +42379,29 @@
   "need": 2,
   "target_boxes": [
    2,
+   3
+  ],
+  "target_points": [
+   [
+    0.625,
+    0.25
+   ],
+   [
+    0.875,
+    0.25
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 8] salah -> visual ulang [3, 4] (aturan 1-atribut). evidence: 1:S 2:S 3:L 4:L 5:S 6:S 7:S 8:S"
+ },
+ "e59d356992a7b8d446ff4d02": {
+  "key": "UPSIDE DOWN",
+  "need": 2,
+  "target_boxes": [
+   2,
    7
   ],
   "target_points": [
@@ -42392,33 +42415,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual harvest batch"
- },
- "e59d356992a7b8d446ff4d02": {
-  "key": "UPSIDE DOWN",
-  "need": 2,
-  "target_boxes": [
-   0,
-   7
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.25
-   ],
-   [
-    0.875,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=upside-down via manual visual harvest batch"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 8] salah -> visual ulang [3, 8] (aturan 1-atribut). evidence: 1:S-standing crop ears-at-top eye-above-mouth 2:S-standing 3:U feet-at-top eyes-below-mouth 4:S-standing 5:S-standing 6:S-standing 7:S-standing 8:U feet-at-top eyes-below-mouth"
  },
  "ef8280e03fcf1e5a14297954": {
   "key": "UPSIDE DOWN",
@@ -42438,10 +42438,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual harvest batch"
+  "note": "kind=upside-down via manual visual harvest batch | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "3b40b3994c87c676b6b5c3fa": {
   "key": "BIGGEST and the SMALLEST",
@@ -42470,8 +42470,31 @@
   "key": "STRIPES",
   "need": 2,
   "target_boxes": [
+   2,
+   3
+  ],
+  "target_points": [
+   [
+    0.625,
+    0.25
+   ],
+   [
+    0.875,
+    0.25
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 3] salah -> visual ulang [3, 4] (aturan 1-atribut). evidence: 3 orange striped body, 4 green striped body; 1 solid,2 orange spotted,5 solid,6 solid,7 spotted,8 spotted. Archived 2 is spotted not striped."
+ },
+ "79739ae981fe9cb9f3589123": {
+  "key": "STRIPES",
+  "need": 2,
+  "target_boxes": [
    1,
-   2
+   3
   ],
   "target_points": [
    [
@@ -42479,38 +42502,15 @@
     0.25
    ],
    [
-    0.625,
+    0.875,
     0.25
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual harvest batch"
- },
- "79739ae981fe9cb9f3589123": {
-  "key": "STRIPES",
-  "need": 2,
-  "target_boxes": [
-   0,
-   4
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.25
-   ],
-   [
-    0.125,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=stripes via manual visual harvest batch"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 5] salah -> visual ulang [2, 4] (aturan 1-atribut). evidence: 1:P-spotted 2:T-body-stripes 3:P-spotted 4:T-body-stripes 5:P-plain 6:P-plain 7:P-plain 8:P-plain"
  },
  "00dadc0c0879fabaadc24f8c": {
   "key": "BIGGEST and the SMALLEST",
@@ -45702,31 +45702,31 @@
   "key": "STRIPES",
   "need": 2,
   "target_boxes": [
-   1,
-   4
+   4,
+   6
   ],
   "target_points": [
    [
-    0.375,
-    0.25
+    0.125,
+    0.75
    ],
    [
-    0.125,
+    0.625,
     0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual harvest_next"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 5] salah -> visual ulang [5, 7] (aturan 1-atribut). evidence: 1:P-spotted 2:P-plain 3:P-plain 4:P-spotted 5:T-body-stripes 6:P-spotted 7:T-body-stripes 8:P-plain"
  },
  "88c347670c0f73697c046069": {
   "key": "STRIPES",
   "need": 2,
   "target_boxes": [
    1,
-   2
+   5
   ],
   "target_points": [
    [
@@ -45734,95 +45734,49 @@
     0.25
    ],
    [
-    0.625,
-    0.25
+    0.375,
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual harvest_next"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 3] salah -> visual ulang [2, 6] (aturan 1-atribut). evidence: 1:P-spotted 2:T-body-stripes 3:P-plain 4:P-spotted 5:P-plain 6:T-body-stripes 7:P-spotted 8:P-spotted"
  },
  "fabff0ecd2c64724274d72ea": {
   "key": "STRIPES",
   "need": 2,
   "target_boxes": [
-   4,
-   6
+   3,
+   4
   ],
   "target_points": [
    [
-    0.125,
-    0.75
+    0.875,
+    0.25
    ],
    [
-    0.625,
+    0.125,
     0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual harvest_next"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [5, 7] salah -> visual ulang [4, 5] (aturan 1-atribut). evidence: 4 green striped body, 5 red-brown striped body; 1-3 solid/spotted-free solid bodies,6 solid purple,7 pink spotted,8 solid green. Archived 7 is spotted not striped."
  },
  "c17e2138dd1cf8655c62edd1": {
   "key": "STRIPES",
   "need": 2,
   "target_boxes": [
-   6,
-   0
-  ],
-  "target_points": [
-   [
-    0.625,
-    0.75
-   ],
-   [
-    0.125,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=stripes via manual visual harvest_next"
- },
- "372adf617f93c1c56d0444a4": {
-  "key": "STRIPES",
-  "need": 2,
-  "target_boxes": [
-   4,
-   6
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.75
-   ],
-   [
-    0.625,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=stripes via manual visual harvest_next"
- },
- "0cab71ebad3c8380ead830e6": {
-  "key": "STRIPES",
-  "need": 2,
-  "target_boxes": [
-   2,
+   1,
    7
   ],
   "target_points": [
    [
-    0.625,
+    0.375,
     0.25
    ],
    [
@@ -45831,10 +45785,56 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual harvest_next"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 7] salah -> visual ulang [2, 8] (aturan 1-atribut). evidence: 1:P-plain 2:T-body-stripes 3:P-spotted 4:P-plain 5:P-spotted 6:P-plain 7:P-plain 8:T-body-stripes"
+ },
+ "372adf617f93c1c56d0444a4": {
+  "key": "STRIPES",
+  "need": 2,
+  "target_boxes": [
+   0,
+   6
+  ],
+  "target_points": [
+   [
+    0.125,
+    0.25
+   ],
+   [
+    0.625,
+    0.75
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [5, 7] salah -> visual ulang [1, 7] (aturan 1-atribut). evidence: 1:T-body-stripes 2:P-plain 3:P-spotted 4:P-plain 5:P-spotted 6:P-plain 7:T-body-stripes 8:P-plain"
+ },
+ "0cab71ebad3c8380ead830e6": {
+  "key": "STRIPES",
+  "need": 2,
+  "target_boxes": [
+   1,
+   3
+  ],
+  "target_points": [
+   [
+    0.375,
+    0.25
+   ],
+   [
+    0.875,
+    0.25
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 8] salah -> visual ulang [2, 4] (aturan 1-atribut). evidence: 1:P-plain 2:T-body-stripes 3:P-plain 4:T-body-stripes 5:P-spotted 6:P-spotted 7:P-plain 8:P-plain"
  },
  "3d9c52ec1683ee622f96bd6c": {
   "key": "NO WINGS",
@@ -45863,12 +45863,12 @@
   "key": "NO WINGS",
   "need": 2,
   "target_boxes": [
-   2,
+   3,
    5
   ],
   "target_points": [
    [
-    0.625,
+    0.875,
     0.25
    ],
    [
@@ -45877,10 +45877,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual harvest_next"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 6] salah -> visual ulang [4, 6] (aturan 1-atribut). evidence: 1:W-pink-butterfly 2:W-batwing 3:W-white-feather 4:N-none 5:W-blue-butterfly 6:N-none 7:W-white-feather 8:W-batwing"
  },
  "430e9922857335fab2fda89f": {
   "key": "NO WINGS",
@@ -45932,98 +45932,6 @@
   "key": "NO WINGS",
   "need": 2,
   "target_boxes": [
-   2,
-   6
-  ],
-  "target_points": [
-   [
-    0.625,
-    0.25
-   ],
-   [
-    0.625,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-wings via manual visual harvest_next"
- },
- "caf04d772727ce46d703c09c": {
-  "key": "NO WINGS",
-  "need": 2,
-  "target_boxes": [
-   4,
-   6
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.75
-   ],
-   [
-    0.625,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-wings via manual visual harvest_next"
- },
- "13284abf8f3886b384c4d591": {
-  "key": "UPSIDE DOWN",
-  "need": 2,
-  "target_boxes": [
-   1,
-   7
-  ],
-  "target_points": [
-   [
-    0.375,
-    0.25
-   ],
-   [
-    0.875,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=upside-down via manual visual harvest_all"
- },
- "990193b295c6b2ed70bf7218": {
-  "key": "NO WINGS",
-  "need": 2,
-  "target_boxes": [
-   0,
-   6
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.25
-   ],
-   [
-    0.625,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-wings via manual visual harvest_all"
- },
- "ce3754d18d9b68128808633d": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
    1,
    2
   ],
@@ -46038,33 +45946,125 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_all"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 7] salah -> visual ulang [2, 3] (aturan 1-atribut). evidence: 1:W-batwing 2:N-none 3:N-none 4:W-batwing 5:W-pink-butterfly 6:W-white-feather 7:W-pink-butterfly 8:W-white-feather"
+ },
+ "caf04d772727ce46d703c09c": {
+  "key": "NO WINGS",
+  "need": 2,
+  "target_boxes": [
+   3,
+   4
+  ],
+  "target_points": [
+   [
+    0.875,
+    0.25
+   ],
+   [
+    0.125,
+    0.75
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [5, 7] salah -> visual ulang [4, 5] (aturan 1-atribut). evidence: 1:W-batwing 2:W-batwing 3:W-batwing 4:N-none 5:N-none 6:W-white-feather 7:W-batwing 8:W-white-feather"
+ },
+ "13284abf8f3886b384c4d591": {
+  "key": "UPSIDE DOWN",
+  "need": 2,
+  "target_boxes": [
+   4,
+   7
+  ],
+  "target_points": [
+   [
+    0.125,
+    0.75
+   ],
+   [
+    0.875,
+    0.75
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 8] salah -> visual ulang [5, 8] (aturan 1-atribut). evidence: 1:S eye-above-mouth 2:S eyes-above-mouth 3:S eyes-above-smile 4:S eyes-above-mouth 5:U mouth-above-eyes feet-top 6:S eye-above-mouth 7:S eyes-above-mouth 8:U mouth-above-eye propeller-bottom"
+ },
+ "990193b295c6b2ed70bf7218": {
+  "key": "NO WINGS",
+  "need": 2,
+  "target_boxes": [
+   0,
+   3
+  ],
+  "target_points": [
+   [
+    0.125,
+    0.25
+   ],
+   [
+    0.875,
+    0.25
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 7] salah -> visual ulang [1, 4] (aturan 1-atribut). evidence: 1:N-none 2:W-blue-butterfly 3:W-batwing 4:N-none 5:W-white-feather 6:W-pink-butterfly 7:W-white-feather 8:W-batwing"
+ },
+ "ce3754d18d9b68128808633d": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   1,
+   6
+  ],
+  "target_points": [
+   [
+    0.375,
+    0.25
+   ],
+   [
+    0.625,
+    0.75
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 3] salah -> visual ulang [2, 7] (aturan 1-atribut). evidence: 1:S-spikes 2:B-bald 3:A-antenna 4:A-antenna 5:S-spikes 6:H-horns 7:B-bald 8:S-spikes"
  },
  "16e805f4ea9a69393eedf522": {
   "key": "LYING ON THEIR SIDE",
   "need": 2,
   "target_boxes": [
-   6,
-   5
+   5,
+   7
   ],
   "target_points": [
    [
-    0.625,
+    0.375,
     0.75
    ],
    [
-    0.375,
+    0.875,
     0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual harvest_all"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [6, 7] salah -> visual ulang [6, 8] (aturan 1-atribut). evidence: 1:S-standing 2:S-standing 3:S-standing 4:S-standing 5:S-standing 6:L-lying 7:S-standing 8:L-lying"
  },
  "0d676cedad6f42e8e471eaf5": {
   "key": "BIGGEST and the SMALLEST",
@@ -46093,8 +46093,77 @@
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
+   3,
+   6
+  ],
+  "target_points": [
+   [
+    0.875,
+    0.25
+   ],
+   [
+    0.625,
+    0.75
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 4] salah -> visual ulang [4, 7] (aturan 1-atribut). evidence: 1:Horns 2:Spikes 3:Horns 4:B-bald 5:Ears-long 6:Propeller 7:B-bald 8:Antenna"
+ },
+ "101d64ac57141682b7cef9f3": {
+  "key": "LYING ON THEIR SIDE",
+  "need": 2,
+  "target_boxes": [
+   3,
+   5
+  ],
+  "target_points": [
+   [
+    0.875,
+    0.25
+   ],
+   [
+    0.375,
+    0.75
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 4] salah -> visual ulang [4, 6] (aturan 1-atribut). evidence: 1:S-standing 2:S-standing 3:S-standing 4:L-lying 5:S-standing 6:L-lying 7:S-standing 8:S-standing"
+ },
+ "ed01f8b8ef08e528ea60880d": {
+  "key": "BIGGEST and the SMALLEST",
+  "need": 2,
+  "target_boxes": [
+   0,
+   6
+  ],
+  "target_points": [
+   [
+    0.125,
+    0.25
+   ],
+   [
+    0.625,
+    0.75
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 6] salah -> visual ulang [1, 7] (aturan 1-atribut). evidence: rank:7>4>2>6>5>8>3>1"
+ },
+ "04ece41c869a4de218def9d5": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
    2,
-   3
+   6
   ],
   "target_points": [
    [
@@ -46102,91 +46171,22 @@
     0.25
    ],
    [
-    0.875,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_all"
- },
- "101d64ac57141682b7cef9f3": {
-  "key": "LYING ON THEIR SIDE",
-  "need": 2,
-  "target_boxes": [
-   1,
-   3
-  ],
-  "target_points": [
-   [
-    0.375,
-    0.25
-   ],
-   [
-    0.875,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=tilted via manual visual harvest_all"
- },
- "ed01f8b8ef08e528ea60880d": {
-  "key": "BIGGEST and the SMALLEST",
-  "need": 2,
-  "target_boxes": [
-   5,
-   0
-  ],
-  "target_points": [
-   [
-    0.375,
-    0.75
-   ],
-   [
-    0.125,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=size via manual visual harvest_all"
- },
- "04ece41c869a4de218def9d5": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   1,
-   4
-  ],
-  "target_points": [
-   [
-    0.375,
-    0.25
-   ],
-   [
-    0.125,
+    0.625,
     0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_all"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 5] salah -> visual ulang [3, 7] (aturan 1-atribut). evidence: 1:propeller 2:horns 3:bald 4:long-ears 5:antenna 6:horns 7:bald 8:antenna"
  },
  "4f6738a2b1d440fddb3d5add": {
   "key": "UPSIDE DOWN",
   "need": 2,
   "target_boxes": [
    5,
-   4
+   7
   ],
   "target_points": [
    [
@@ -46194,26 +46194,49 @@
     0.75
    ],
    [
-    0.125,
+    0.875,
     0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual harvest_all"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [5, 6] salah -> visual ulang [6, 8] (aturan 1-atribut). evidence: 1:S eyes-above-mouth 2:S eyes-above-mouth 3:S eyes-above-smile 4:S eyes-above-mouth 5:S eyes-above-smile propeller-top 6:U mouth-above-eyes ears-bottom 7:S eye-above-mouth 8:U mouth-above-eye spikes-bottom"
  },
  "0ef366ca77621d8bf291d202": {
   "key": "LYING ON THEIR SIDE",
   "need": 2,
   "target_boxes": [
-   3,
+   4,
+   6
+  ],
+  "target_points": [
+   [
+    0.125,
+    0.75
+   ],
+   [
+    0.625,
+    0.75
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [4, 5] salah -> visual ulang [5, 7] (aturan 1-atribut). evidence: 1:S 2:S 3:S 4:S 5:L 6:S 7:L 8:S"
+ },
+ "b291d00306a51d08212a6ff2": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   1,
    4
   ],
   "target_points": [
    [
-    0.875,
+    0.375,
     0.25
    ],
    [
@@ -46222,33 +46245,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual harvest_all"
- },
- "b291d00306a51d08212a6ff2": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   0,
-   3
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.25
-   ],
-   [
-    0.875,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_all"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 4] salah -> visual ulang [2, 5] (aturan 1-atribut). evidence: 1:H-ears 2:B-bald 3:H-propeller 4:H-antenna 5:B-bald 6:H-antenna 7:H-ears 8:H-spikes"
  },
  "9d720cabb0d7328e4f6ba6de": {
   "key": "NOTHING ON THE HEAD",
@@ -46268,45 +46268,22 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx2"
+  "note": "kind=no-head-item via manual visual harvest_nx2 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "b73c9a4cae8b2d4f1ab626bf": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   0,
-   1
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.25
-   ],
-   [
-    0.375,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx2"
- },
- "45c0d5fb43158bdf0b5eee17": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   5,
+   2,
    6
   ],
   "target_points": [
    [
-    0.375,
-    0.75
+    0.625,
+    0.25
    ],
    [
     0.625,
@@ -46314,12 +46291,12 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx2"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 2] salah -> visual ulang [3, 7] (aturan 1-atribut). evidence: 1:H-propeller 2:H-horns 3:B-bald 4:H-propeller 5:H-ears 6:H-antenna 7:B-bald 8:H-ears"
  },
- "c93c758336470b3ea189b494": {
+ "45c0d5fb43158bdf0b5eee17": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
@@ -46337,63 +46314,86 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx2"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [6, 7] salah -> visual ulang [4, 6] (aturan 1-atribut). evidence: 1:H-ears-long 2:H-antenna 3:H-horns 4:B-bald 5:H-horns 6:B-bald 7:H-spikes 8:H-horns"
+ },
+ "c93c758336470b3ea189b494": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   2,
+   6
+  ],
+  "target_points": [
+   [
+    0.625,
+    0.25
+   ],
+   [
+    0.625,
+    0.75
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [4, 6] salah -> visual ulang [3, 7] (aturan 1-atribut). evidence: 1:H-antenna 2:H-antenna 3:B-bald 4:H-ears 5:H-spikes 6:H-horns 7:B-bald 8:H-horns"
  },
  "8da1f0c31ee702ccf6e16605": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   0,
-   3
+   5,
+   7
   ],
   "target_points": [
    [
-    0.125,
-    0.25
+    0.375,
+    0.75
    ],
    [
     0.875,
-    0.25
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx2"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 4] salah -> visual ulang [6, 8] (aturan 1-atribut). evidence: 1:Horns 2:Antenna 3:Spikes 4:Antenna 5:Spikes 6:B-bald 7:Ears-long 8:B-bald"
  },
  "929585501e8d1e442482e10b": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   4,
-   5
+   2,
+   4
   ],
   "target_points": [
    [
-    0.125,
-    0.75
+    0.625,
+    0.25
    ],
    [
-    0.375,
+    0.125,
     0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx2"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [5, 6] salah -> visual ulang [3, 5] (aturan 1-atribut). evidence: 1:Horns 2:Spikes 3:B-bald 4:Spikes 5:B-bald 6:Spikes 7:Antenna 8:Antenna"
  },
  "3986fd13f597252526986411": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
    0,
-   3
+   7
   ],
   "target_points": [
    [
@@ -46402,14 +46402,14 @@
    ],
    [
     0.875,
-    0.25
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx2"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 4] salah -> visual ulang [1, 8] (aturan 1-atribut). evidence: 1:bald 2:spikes 3:spikes 4:antenna 5:horns 6:propeller 7:long-ears 8:bald"
  },
  "99f556215e22a3bc526f6f3f": {
   "key": "NOTHING ON THE HEAD",
@@ -46429,17 +46429,17 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx2"
+  "note": "kind=no-head-item via manual visual harvest_nx2 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "bf6a00b30d5ab4e74cba07ef": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
    0,
-   4
+   2
   ],
   "target_points": [
    [
@@ -46447,68 +46447,68 @@
     0.25
    ],
    [
-    0.125,
-    0.75
+    0.625,
+    0.25
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx2"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 5] salah -> visual ulang [1, 3] (aturan 1-atribut). evidence: 1:B-bald 2:H-propeller 3:B-bald 4:H-spikes 5:H-spikes 6:H-ears 7:H-spikes 8:H-antenna"
  },
  "ed162007710b2d2122373c79": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   4,
-   7
+   3,
+   4
   ],
   "target_points": [
    [
-    0.125,
-    0.75
+    0.875,
+    0.25
    ],
    [
-    0.875,
+    0.125,
     0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx2"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [5, 8] salah -> visual ulang [4, 5] (aturan 1-atribut). evidence: 1:P-propeller 2:A-antenna 3:S-spikes 4:B-bald 5:B-bald 6:P-propeller 7:E-ears 8:S-spikes"
  },
  "fd9e1f25dc45d364b6a0d734": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   0,
-   1
+   1,
+   3
   ],
   "target_points": [
    [
-    0.125,
+    0.375,
     0.25
    ],
    [
-    0.375,
+    0.875,
     0.25
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx2"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 2] salah -> visual ulang [2, 4] (aturan 1-atribut). evidence: 2 blue bald smooth dome, 4 purple bald smooth dome; 1 ears,3 spikes,5 spikes,6 antennae,7 horns,8 spikes disqualify. Archived 1 has ears."
  },
  "8c238733d7dfdf06a7fc2fa2": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
    0,
-   3
+   6
   ],
   "target_points": [
    [
@@ -46516,61 +46516,61 @@
     0.25
    ],
    [
-    0.875,
-    0.25
+    0.625,
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx2"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 4] salah -> visual ulang [1, 7] (aturan 1-atribut). evidence: 1:B-bald(zoom,same-colour-top) 2:Spikes 3:Ears-long 4:Spikes 5:Propeller 6:Ears-long 7:B-bald(zoom) 8:Horns"
  },
  "84527c8ee58f273137c1b85a": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   3,
-   5
+   2,
+   6
   ],
   "target_points": [
    [
-    0.875,
+    0.625,
     0.25
    ],
    [
-    0.375,
+    0.625,
     0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx3"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [4, 6] salah -> visual ulang [3, 7] (aturan 1-atribut). evidence: 1:Spikes 2:Spikes 3:B-bald 4:Horns 5:Spikes 6:Ears-long 7:B-bald 8:Spikes"
  },
  "db41f5b90249f12802b0e1c1": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   5,
-   7
+   1,
+   4
   ],
   "target_points": [
    [
     0.375,
-    0.75
+    0.25
    ],
    [
-    0.875,
+    0.125,
     0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx3"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [6, 8] salah -> visual ulang [2, 5] (aturan 1-atribut). evidence: 1:S-spikes 2:B-bald 3:E-ears 4:S-spikes 5:B-bald 6:E-ears 7:H-horns 8:A-antenna"
  },
  "742d54417132d0244d6dc4d7": {
   "key": "NOTHING ON THE HEAD",
@@ -46590,44 +46590,44 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx3"
+  "note": "kind=no-head-item via manual visual harvest_nx3 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "333f1b404ae0ad4ad8694d08": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   6,
-   7
+   0,
+   3
   ],
   "target_points": [
    [
-    0.625,
-    0.75
+    0.125,
+    0.25
    ],
    [
     0.875,
-    0.75
+    0.25
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx3"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [7, 8] salah -> visual ulang [1, 4] (aturan 1-atribut). evidence: 1:bald 2:horns 3:spikes 4:bald 5:long-ears 6:propeller 7:propeller 8:propeller"
  },
  "7a7bd1e44482d08f80735f1f": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   0,
+   3,
    4
   ],
   "target_points": [
    [
-    0.125,
+    0.875,
     0.25
    ],
    [
@@ -46636,127 +46636,12 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx3"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 5] salah -> visual ulang [4, 5] (aturan 1-atribut). evidence: 1:Horns 2:Horns 3:Propeller 4:B-bald 5:B-bald 6:Horns 7:Spikes 8:Horns"
  },
  "06c4efae74351d58c3907c4a": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   0,
-   4
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.25
-   ],
-   [
-    0.125,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx3"
- },
- "6856559969665b97caaf4584": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   1,
-   5
-  ],
-  "target_points": [
-   [
-    0.375,
-    0.25
-   ],
-   [
-    0.375,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx3"
- },
- "893385f8977cb45a09e71745": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   1,
-   6
-  ],
-  "target_points": [
-   [
-    0.375,
-    0.25
-   ],
-   [
-    0.625,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx3"
- },
- "130016335d69858cea95cb4b": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   4,
-   5
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.75
-   ],
-   [
-    0.375,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx3"
- },
- "07bb74a43e6ce7d4f1529a37": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   2,
-   5
-  ],
-  "target_points": [
-   [
-    0.625,
-    0.25
-   ],
-   [
-    0.375,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx3"
- },
- "4e558e616f4c3eabbca178f2": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
@@ -46774,63 +46659,17 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx3"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 5] salah -> visual ulang [1, 2] (aturan 1-atribut). evidence: 1:bald 2:bald 3:propeller 4:antenna 5:spikes 6:antenna 7:antenna 8:antenna"
  },
- "c0e0f7ffbab907bbf88ec85f": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   4,
-   5
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.75
-   ],
-   [
-    0.375,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx3"
- },
- "e768ccc32ca4e61c5b45830f": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   3,
-   5
-  ],
-  "target_points": [
-   [
-    0.875,
-    0.25
-   ],
-   [
-    0.375,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx4"
- },
- "71e3f4234d899e7c2243d8c3": {
+ "6856559969665b97caaf4584": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
    1,
-   2
+   4
   ],
   "target_points": [
    [
@@ -46838,17 +46677,17 @@
     0.25
    ],
    [
-    0.625,
-    0.25
+    0.125,
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx4"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 6] salah -> visual ulang [2, 5] (aturan 1-atribut). evidence: 1:H-antenna 2:B-bald 3:H-ears-long 4:H-spikes 5:B-bald 6:H-antenna 7:H-propeller 8:H-antenna"
  },
- "3424d1f74d78bbcea6fc916a": {
+ "893385f8977cb45a09e71745": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
@@ -46866,12 +46705,12 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx4"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 7] salah -> visual ulang [1, 8] (aturan 1-atribut). evidence: 1:B-bald 2:Antenna 3:Propeller 4:Ears-long 5:Ears-long 6:Propeller 7:Antenna 8:B-bald"
  },
- "db395ef4257e359b6212dc11": {
+ "130016335d69858cea95cb4b": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
@@ -46889,56 +46728,217 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx4"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [5, 6] salah -> visual ulang [2, 7] (aturan 1-atribut). evidence: 1:spikes 2:bald 3:horns 4:spikes 5:long-ears 6:antenna 7:bald 8:spikes"
+ },
+ "07bb74a43e6ce7d4f1529a37": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   2,
+   7
+  ],
+  "target_points": [
+   [
+    0.625,
+    0.25
+   ],
+   [
+    0.8711,
+    0.7978
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 6] salah -> visual ulang [3, 8] (aturan 1-atribut). evidence: 1:horns 2:propeller 3:bald 4:antenna 5:long-ears 6:spikes 7:spikes 8:bald"
+ },
+ "4e558e616f4c3eabbca178f2": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   1,
+   7
+  ],
+  "target_points": [
+   [
+    0.3956,
+    0.2638
+   ],
+   [
+    0.8529,
+    0.756
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 2] salah -> visual ulang [2, 8] (aturan 1-atribut). evidence: 1:H-ears-long 2:B-bald 3:H-spikes 4:H-horns 5:H-ears-long 6:H-ears-long 7:H-horns 8:B-bald"
+ },
+ "c0e0f7ffbab907bbf88ec85f": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   2,
+   7
+  ],
+  "target_points": [
+   [
+    0.5981,
+    0.268
+   ],
+   [
+    0.8845,
+    0.7808
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [5, 6] salah -> visual ulang [3, 8] (aturan 1-atribut). evidence: 1:H-propeller 2:H-antenna 3:B-bald 4:H-propeller 5:H-ears 6:H-antenna 7:H-horns 8:B-bald"
+ },
+ "e768ccc32ca4e61c5b45830f": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   1,
+   4
+  ],
+  "target_points": [
+   [
+    0.3543,
+    0.2757
+   ],
+   [
+    0.1489,
+    0.7539
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [4, 6] salah -> visual ulang [2, 5] (aturan 1-atribut). evidence: 1:P-propeller 2:B-bald 3:A-antenna 4:H-horns 5:B-bald 6:P-propeller 7:H-horns 8:P-propeller"
+ },
+ "71e3f4234d899e7c2243d8c3": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   2,
+   3
+  ],
+  "target_points": [
+   [
+    0.6292,
+    0.2851
+   ],
+   [
+    0.8695,
+    0.2809
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 3] salah -> visual ulang [3, 4] (aturan 1-atribut). evidence: 1:Ears-long 2:Spikes-mohawk 3:B-bald 4:B-bald(zoom) 5:Antenna 6:Horns 7:Horns 8:Ears-long"
+ },
+ "3424d1f74d78bbcea6fc916a": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   1,
+   7
+  ],
+  "target_points": [
+   [
+    0.3747,
+    0.2486
+   ],
+   [
+    0.8721,
+    0.794
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 8] salah -> visual ulang [2, 8] (aturan 1-atribut). evidence: 1:antenna 2:bald 3:propeller 4:long-ears 5:antenna 6:spikes 7:propeller 8:bald"
+ },
+ "db395ef4257e359b6212dc11": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   1,
+   4
+  ],
+  "target_points": [
+   [
+    0.3995,
+    0.2672
+   ],
+   [
+    0.1399,
+    0.7853
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 7] salah -> visual ulang [2, 5] (aturan 1-atribut). evidence: 1:S-spikes 2:B-bald 3:H-horns 4:E-ears 5:B-bald 6:E-ears 7:P-propeller 8:P-propeller"
  },
  "41ca075648d0e7f22ccb6e58": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   7,
-   4
+   0,
+   7
   ],
   "target_points": [
    [
-    0.875,
-    0.75
+    0.1333,
+    0.2483
    ],
    [
-    0.125,
-    0.75
+    0.8627,
+    0.7798
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx4"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [5, 8] salah -> visual ulang [1, 8] (aturan 1-atribut). evidence: 1:B-bald 2:H-ears-long 3:H-ears-long 4:H-propeller 5:H-antenna 6:H-ears-long 7:H-spikes 8:B-bald"
  },
  "2b8bbf30c50fd9ab8a302807": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   0,
-   2
+   2,
+   6
   ],
   "target_points": [
    [
-    0.125,
-    0.25
+    0.6415,
+    0.2827
    ],
    [
-    0.625,
-    0.25
+    0.6332,
+    0.7739
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx4"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 3] salah -> visual ulang [3, 7] (aturan 1-atribut). evidence: 1:antenna 2:propeller 3:bald 4:horns 5:antenna 6:horns 7:bald 8:long-ears"
  },
  "56ab31b428394b6352185be5": {
   "key": "NOTHING ON THE HEAD",
@@ -46968,115 +46968,115 @@
   "need": 2,
   "target_boxes": [
    2,
-   3
+   6
   ],
   "target_points": [
    [
-    0.625,
-    0.25
+    0.6097,
+    0.273
    ],
    [
-    0.875,
-    0.25
+    0.6202,
+    0.7552
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx4"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 4] salah -> visual ulang [3, 7] (aturan 1-atribut). evidence: 1:Spikes 2:Spikes 3:B-bald(zoom,pointed-same-colour-dome) 4:Propeller 5:Antenna 6:Antenna 7:B-bald(zoom,pointed-dome) 8:Horns"
  },
  "b2ee63996d535f5f17722a17": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   7,
-   2
+   5,
+   7
   ],
   "target_points": [
    [
-    0.875,
-    0.75
+    0.3936,
+    0.7568
    ],
    [
-    0.625,
-    0.25
+    0.8872,
+    0.8006
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx4"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 8] salah -> visual ulang [6, 8] (aturan 1-atribut). evidence: 1:H-antenna 2:H-antenna 3:H-antenna 4:H-horns 5:H-spikes 6:B-bald 7:H-spikes 8:B-bald"
  },
  "713995fc7974ffdc55776063": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   2,
-   5
+   5,
+   6
   ],
   "target_points": [
    [
-    0.625,
-    0.25
+    0.3626,
+    0.8022
    ],
    [
-    0.375,
-    0.75
+    0.6486,
+    0.7541
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx4"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 6] salah -> visual ulang [6, 7] (aturan 1-atribut). evidence: 1:H-horns 2:H-propeller 3:H-spikes 4:H-ears-long 5:H-ears-long 6:B-bald 7:B-bald 8:H-spikes"
  },
  "3a01fd0d2debd7ccbd6e7463": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   1,
-   5
+   0,
+   7
   ],
   "target_points": [
    [
-    0.375,
-    0.25
+    0.12,
+    0.284
    ],
    [
-    0.375,
-    0.75
+    0.8833,
+    0.7485
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx4"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 6] salah -> visual ulang [1, 8] (aturan 1-atribut). evidence: 1:bald 2:horns 3:long-ears 4:long-ears 5:horns 6:long-ears 7:propeller 8:bald"
  },
  "ffef740db4cdafcd198af47a": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   1,
+   2,
    7
   ],
   "target_points": [
    [
-    0.375,
-    0.25
+    0.6459,
+    0.2536
    ],
    [
-    0.875,
-    0.75
+    0.8883,
+    0.7974
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx4"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 8] salah -> visual ulang [3, 8] (aturan 1-atribut). evidence: 3 purple bald smooth dome, 8 green bald smooth dome (crop confirmed); 1 propeller,2 antennae,4 horns,5 ears,6 ears,7 propeller disqualify. Archived 2 has antennae."
  },
  "a3a3c1aeb6285bb44277fa85": {
   "key": "UPSIDE DOWN",
@@ -47174,24 +47174,24 @@
   "key": "UPSIDE DOWN",
   "need": 2,
   "target_boxes": [
-   6,
-   2
+   3,
+   6
   ],
   "target_points": [
    [
-    0.625,
-    0.75
+    0.875,
+    0.25
    ],
    [
     0.625,
-    0.25
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual harvest_nx5"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 7] salah -> visual ulang [4, 7] (aturan 1-atribut). evidence: 1:S eye-above-mouth 2:S eyes-above-mouth 3:S eyes-above-mouth 4:U mouth-above-eye antennae-bottom 5:S eye-above-mouth 6:S eye-above-mouth 7:U mouth-above-eye spikes-bottom 8:S eye-above-mouth"
  },
  "a2bcda61e349fbb23d4d3dac": {
   "key": "LYING ON THEIR SIDE",
@@ -47303,10 +47303,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual harvest_nx5"
+  "note": "kind=upside-down via manual visual harvest_nx5 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "9207a2c127cc775f12dda962": {
   "key": "UPSIDE DOWN",
@@ -47450,128 +47450,128 @@
   "key": "NO WINGS",
   "need": 2,
   "target_boxes": [
-   0,
-   2
+   1,
+   6
   ],
   "target_points": [
    [
-    0.125,
+    0.375,
     0.25
    ],
    [
     0.625,
-    0.25
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual harvest_nx6"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 3] salah -> visual ulang [2, 7] (aturan 1-atribut). evidence: 1:W-batwing 2:N-none 3:W-pink-butterfly 4:W-batwing 5:W-batwing 6:W-batwing 7:N-none 8:W-pink-butterfly"
  },
  "307332ebb2140fcbcfe2e97e": {
   "key": "LYING ON THEIR SIDE",
   "need": 2,
   "target_boxes": [
-   5,
-   2
+   3,
+   5
   ],
   "target_points": [
    [
-    0.375,
-    0.75
+    0.875,
+    0.25
    ],
    [
-    0.625,
-    0.25
+    0.375,
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual harvest_nx6"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 6] salah -> visual ulang [4, 6] (aturan 1-atribut). evidence: 1:S-standing 2:S-standing 3:S-standing 4:L-lying 5:S-standing 6:L-lying 7:S-standing 8:S-standing"
  },
  "6f3db2899af7a1975960d0f0": {
   "key": "STRIPES",
   "need": 2,
   "target_boxes": [
-   3,
-   7
+   1,
+   6
   ],
   "target_points": [
    [
-    0.875,
+    0.375,
     0.25
    ],
    [
-    0.875,
+    0.625,
     0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual harvest_nx6"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [4, 8] salah -> visual ulang [2, 7] (aturan 1-atribut). evidence: 1:P-plain 2:T-body-stripes 3:P-spotted 4:P-plain 5:P-spotted 6:P-plain 7:T-body-stripes 8:P-plain"
  },
  "e1e716fe78cc0d16ca608deb": {
   "key": "NO WINGS",
   "need": 2,
   "target_boxes": [
-   2,
-   4
+   4,
+   6
   ],
   "target_points": [
    [
-    0.625,
-    0.25
+    0.125,
+    0.75
    ],
    [
-    0.125,
+    0.625,
     0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual harvest_nx6"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 5] salah -> visual ulang [5, 7] (aturan 1-atribut). evidence: 1:W-white-feather 2:W-batwing 3:W-white-feather 4:W-batwing 5:N-none 6:W-batwing 7:N-none 8:W-batwing"
  },
  "75240a1aec65bece0e92bee8": {
   "key": "LYING ON THEIR SIDE",
   "need": 2,
   "target_boxes": [
-   7,
-   1
+   6,
+   7
   ],
   "target_points": [
    [
-    0.875,
+    0.625,
     0.75
    ],
    [
-    0.375,
-    0.25
+    0.875,
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual harvest_nx6"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 8] salah -> visual ulang [7, 8] (aturan 1-atribut). evidence: 1:S-standing 2:S-standing 3:S-standing 4:S-standing 5:S-standing 6:S-standing 7:L-lying 8:L-lying"
  },
  "08e2767234ac9d90217e2346": {
   "key": "UPSIDE DOWN",
   "need": 2,
   "target_boxes": [
-   5,
+   3,
    4
   ],
   "target_points": [
    [
-    0.375,
-    0.75
+    0.875,
+    0.25
    ],
    [
     0.125,
@@ -47579,10 +47579,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual harvest_nx6"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [5, 6] salah -> visual ulang [4, 5] (aturan 1-atribut). evidence: 1:S eye-above-mouth 2:S eye-above-mouth 3:S eye-above-mouth 4:U mouth-above-eye feet-top propeller-bottom 5:U mouth-above-eye feet-top 6:S eyes-above-mouth 7:S eye-above-mouth 8:S eyes-above-mouth"
  },
  "e193c557b1afd1f73dc3797a": {
   "key": "UPSIDE DOWN",
@@ -47602,10 +47602,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual harvest_nx6"
+  "note": "kind=upside-down via manual visual harvest_nx6 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "72f617a92a297f93ed0b96c3": {
   "key": "BIGGEST and the SMALLEST",
@@ -47657,72 +47657,118 @@
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   1,
-   4
+   5,
+   6
   ],
   "target_points": [
    [
     0.375,
-    0.25
+    0.75
    ],
    [
-    0.125,
+    0.625,
     0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx7"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 5] salah -> visual ulang [6, 7] (aturan 1-atribut). evidence: 1:spikes 2:propeller 3:spikes 4:horns 5:antenna 6:bald 7:bald 8:spikes"
  },
  "6d8311133ed56129f6ba601e": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   1,
-   3
+   3,
+   5
   ],
   "target_points": [
    [
-    0.375,
+    0.875,
     0.25
    ],
    [
-    0.875,
-    0.25
+    0.375,
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx7"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 4] salah -> visual ulang [4, 6] (aturan 1-atribut). evidence: 1:H-antenna 2:H-antenna 3:H-ears-long 4:B-bald 5:H-spikes 6:B-bald 7:H-antenna 8:H-ears-long"
  },
  "758c25db780f77be5f736e04": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   4,
-   5
+   3,
+   4
   ],
   "target_points": [
    [
-    0.125,
-    0.75
+    0.875,
+    0.25
    ],
    [
-    0.375,
+    0.125,
     0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx7"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [5, 6] salah -> visual ulang [4, 5] (aturan 1-atribut). evidence: 1:Antenna 2:Propeller 3:Spikes 4:B-bald 5:B-bald 6:Spikes 7:Spikes 8:Spikes"
  },
  "7d94b320ebf25f98f40ce684": {
+  "key": "UPSIDE DOWN",
+  "need": 2,
+  "target_boxes": [
+   0,
+   1
+  ],
+  "target_points": [
+   [
+    0.125,
+    0.25
+   ],
+   [
+    0.375,
+    0.25
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 5] salah -> visual ulang [1, 2] (aturan 1-atribut). evidence: 1:U mouth-above-eyes spikes-bottom 2:U mouth-above-eyes propeller-bottom 3:S eyes-above-mouth 4:S eyes-above-mouth 5:S eyes-above-mouth propeller-top 6:S eyes-above-mouth 7:S eyes-above-smile 8:S eyes-above-smile"
+ },
+ "92e4b0d7be11f97c9ab13d8a": {
+  "key": "NO WINGS",
+  "need": 2,
+  "target_boxes": [
+   1,
+   6
+  ],
+  "target_points": [
+   [
+    0.375,
+    0.25
+   ],
+   [
+    0.625,
+    0.75
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 5] salah -> visual ulang [2, 7] (aturan 1-atribut). evidence: 1:W(butterfly) 2:N 3:W(butterfly) 4:W(feather) 5:W(bat) 6:W(bat) 7:N 8:W(butterfly)"
+ },
+ "dabe353a511b14dd86a7b3e4": {
   "key": "UPSIDE DOWN",
   "need": 2,
   "target_boxes": [
@@ -47740,45 +47786,45 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual harvest_nx7"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [5, 7] salah -> visual ulang [1, 5] (aturan 1-atribut). evidence: 1:U feet-at-top eyes-below-mouth 2:S-standing 3:S-standing 4:S-standing 5:U feet-at-top eyes-below-mouth 6:S-standing 7:S-standing 8:S-standing"
  },
- "92e4b0d7be11f97c9ab13d8a": {
-  "key": "NO WINGS",
+ "f1e334f9fe8cd36fe0e386d2": {
+  "key": "UPSIDE DOWN",
   "need": 2,
   "target_boxes": [
-   1,
-   4
+   3,
+   5
   ],
   "target_points": [
    [
-    0.375,
+    0.875,
     0.25
    ],
    [
-    0.125,
+    0.375,
     0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual harvest_nx7"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 6] salah -> visual ulang [4, 6] (aturan 1-atribut). evidence: 1:S-standing 2:S-standing 3:S-standing 4:U feet-at-top eyes-below-mouth 5:S-standing 6:U feet-at-top eyes-below-mouth 7:S-standing 8:S-tilted crop spikes-at-top eye-above-mouth"
  },
- "dabe353a511b14dd86a7b3e4": {
-  "key": "UPSIDE DOWN",
+ "512a9d5e2bca21c1226afff7": {
+  "key": "STRIPES",
   "need": 2,
   "target_boxes": [
-   4,
+   3,
    6
   ],
   "target_points": [
    [
-    0.125,
-    0.75
+    0.875,
+    0.25
    ],
    [
     0.625,
@@ -47786,56 +47832,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual harvest_nx7"
- },
- "f1e334f9fe8cd36fe0e386d2": {
-  "key": "UPSIDE DOWN",
-  "need": 2,
-  "target_boxes": [
-   1,
-   5
-  ],
-  "target_points": [
-   [
-    0.375,
-    0.25
-   ],
-   [
-    0.375,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=upside-down via manual visual harvest_nx7"
- },
- "512a9d5e2bca21c1226afff7": {
-  "key": "STRIPES",
-  "need": 2,
-  "target_boxes": [
-   5,
-   3
-  ],
-  "target_points": [
-   [
-    0.375,
-    0.75
-   ],
-   [
-    0.875,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=stripes via manual visual harvest_nx7"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [4, 6] salah -> visual ulang [4, 7] (aturan 1-atribut). evidence: 1:P-plain 2:P-plain 3:P-spotted 4:T-body-stripes 5:P-plain 6:P-spotted 7:T-body-stripes 8:P-spotted"
  },
  "032f38147deae52e71efe905": {
   "key": "STRIPES",
@@ -47865,7 +47865,7 @@
   "need": 2,
   "target_boxes": [
    2,
-   0
+   6
   ],
   "target_points": [
    [
@@ -47873,38 +47873,38 @@
     0.25
    ],
    [
-    0.125,
-    0.25
+    0.625,
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual harvest_nx7"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 3] salah -> visual ulang [3, 7] (aturan 1-atribut). evidence: 1:S eye-above-mouth 2:S eye-above-smile 3:U mouth-above-eyes feet-top ears-bottom 4:S eyes-above-mouth 5:S eyes-above-mouth 6:S eye-above-smile 7:U mouth-above-eyes ears-bottom 8:S eyes-above-mouth"
  },
  "d25fe43c4cb8d3ce03d4250d": {
   "key": "NO WINGS",
   "need": 2,
   "target_boxes": [
-   1,
-   4
+   5,
+   6
   ],
   "target_points": [
    [
     0.375,
-    0.25
+    0.75
    ],
    [
-    0.125,
+    0.625,
     0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual harvest_nx7"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 5] salah -> visual ulang [6, 7] (aturan 1-atribut). evidence: 1:W-batwing 2:W-white-feather 3:W-white-feather 4:W-white-feather 5:W-pink-butterfly 6:N-none 7:N-none 8:W-white-feather"
  },
  "6d6ebf6447bb31a328f8c31e": {
   "key": "BIGGEST and the SMALLEST",
@@ -47956,6 +47956,75 @@
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
+   1,
+   2
+  ],
+  "target_points": [
+   [
+    0.375,
+    0.25
+   ],
+   [
+    0.625,
+    0.25
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [4, 6] salah -> visual ulang [2, 3] (aturan 1-atribut). evidence: 2 blue bald smooth dome (crop confirmed), 3 red bald smooth; 1 propeller,4 antennae,5 ears,6 horns,7 ears,8 propeller disqualify. Archived 4 and 6 have head items."
+ },
+ "e13d933d5ce73699ad39f347": {
+  "key": "STRIPES",
+  "need": 2,
+  "target_boxes": [
+   1,
+   7
+  ],
+  "target_points": [
+   [
+    0.375,
+    0.25
+   ],
+   [
+    0.875,
+    0.75
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [4, 5] salah -> visual ulang [2, 8] (aturan 1-atribut). evidence: 2 pink striped body, 8 purple striped body (crop confirmed horizontal bands); 1 solid,3 solid,4 solid green,5 spotted teal,6 spotted pink,7 solid. Archived 4 solid and 5 spotted have no body stripes."
+ },
+ "ceabba661899bd4fb97d5496": {
+  "key": "STRIPES",
+  "need": 2,
+  "target_boxes": [
+   5,
+   6
+  ],
+  "target_points": [
+   [
+    0.375,
+    0.75
+   ],
+   [
+    0.625,
+    0.75
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [6, 8] salah -> visual ulang [6, 7] (aturan 1-atribut). evidence: 1:P-plain 2:P-plain 3:P-spotted 4:P-plain 5:P-plain 6:T-body-stripes 7:T-body-stripes 8:P-spotted"
+ },
+ "93fb79a2f6d6f54a8064726d": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
    3,
    5
   ],
@@ -47970,86 +48039,17 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx8"
- },
- "e13d933d5ce73699ad39f347": {
-  "key": "STRIPES",
-  "need": 2,
-  "target_boxes": [
-   4,
-   3
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.75
-   ],
-   [
-    0.875,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=stripes via manual visual harvest_nx8"
- },
- "ceabba661899bd4fb97d5496": {
-  "key": "STRIPES",
-  "need": 2,
-  "target_boxes": [
-   5,
-   7
-  ],
-  "target_points": [
-   [
-    0.375,
-    0.75
-   ],
-   [
-    0.875,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=stripes via manual visual harvest_nx8"
- },
- "93fb79a2f6d6f54a8064726d": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   5,
-   7
-  ],
-  "target_points": [
-   [
-    0.375,
-    0.75
-   ],
-   [
-    0.875,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx8"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [6, 8] salah -> visual ulang [4, 6] (aturan 1-atribut). evidence: 1:Ears-long 2:Propeller 3:Antenna 4:B-bald(zoom) 5:Antenna 6:B-bald 7:Horns 8:Antenna"
  },
  "f286eea6b784180bc1c7d35f": {
   "key": "UPSIDE DOWN",
   "need": 2,
   "target_boxes": [
    2,
-   5
+   7
   ],
   "target_points": [
    [
@@ -48057,72 +48057,49 @@
     0.25
    ],
    [
-    0.375,
+    0.875,
     0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual harvest_nx8"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 6] salah -> visual ulang [3, 8] (aturan 1-atribut). evidence: 1:S-standing 2:S-standing 3:U feet-at-top eyes-below-mouth 4:S-tilted crop propeller-at-top eyes-above-mouth 5:S-standing 6:S-standing 7:S-standing 8:U feet-at-top eyes-below-mouth crop-confirmed"
  },
  "0db9a20e7fef80fb5ddaffc6": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   0,
-   3
+   6,
+   7
   ],
   "target_points": [
    [
-    0.125,
-    0.25
+    0.625,
+    0.75
    ],
    [
     0.875,
-    0.25
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx8"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 4] salah -> visual ulang [7, 8] (aturan 1-atribut). evidence: 1:long-ears 2:long-ears 3:propeller 4:long-ears 5:long-ears 6:propeller 7:bald 8:bald"
  },
  "ca3064e13a216f0a1bafa61b": {
   "key": "LYING ON THEIR SIDE",
   "need": 2,
   "target_boxes": [
    6,
-   2
-  ],
-  "target_points": [
-   [
-    0.625,
-    0.75
-   ],
-   [
-    0.625,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=tilted via manual visual harvest_nx8"
- },
- "845c3b98fdf34b4732dc902e": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   4,
    7
   ],
   "target_points": [
    [
-    0.125,
+    0.625,
     0.75
    ],
    [
@@ -48131,17 +48108,17 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx8"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 7] salah -> visual ulang [7, 8] (aturan 1-atribut). evidence: 1:S-standing 2:S-standing 3:S-standing 4:S-standing 5:S-standing 6:S-standing 7:L-lying 8:L-lying"
  },
- "a2a08447a2bcb7589c86fe70": {
-  "key": "BIGGEST and the SMALLEST",
+ "845c3b98fdf34b4732dc902e": {
+  "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
    6,
-   1
+   7
   ],
   "target_points": [
    [
@@ -48149,15 +48126,38 @@
     0.75
    ],
    [
-    0.375,
-    0.25
+    0.875,
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual harvest_nx8"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [5, 8] salah -> visual ulang [7, 8] (aturan 1-atribut). evidence: 1:Antenna 2:Ears-long 3:Horns 4:Horns 5:Ears-long 6:Horns 7:B-bald 8:B-bald"
+ },
+ "a2a08447a2bcb7589c86fe70": {
+  "key": "BIGGEST and the SMALLEST",
+  "need": 2,
+  "target_boxes": [
+   3,
+   6
+  ],
+  "target_points": [
+   [
+    0.875,
+    0.25
+   ],
+   [
+    0.625,
+    0.75
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 7] salah -> visual ulang [4, 7] (aturan 1-atribut). evidence: rank:7>3>2>1>5>8>6>4"
  },
  "d808300e91abf8bd8b325f64": {
   "key": "UPSIDE DOWN",
@@ -49566,26 +49566,49 @@
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   3,
-   5
+   0,
+   7
   ],
   "target_points": [
    [
-    0.875,
-    0.25
+    0.101,
+    0.2832
    ],
    [
-    0.375,
-    0.75
+    0.8642,
+    0.7843
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx9"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [4, 6] salah -> visual ulang [1, 8] (aturan 1-atribut). evidence: 1:bald 2:antenna 3:propeller 4:antenna 5:long-ears 6:horns 7:long-ears 8:bald"
  },
  "5e1d4600eb90cf6b8b8b1b42": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   1,
+   3
+  ],
+  "target_points": [
+   [
+    0.3832,
+    0.2574
+   ],
+   [
+    0.8811,
+    0.2876
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 7] salah -> visual ulang [2, 4] (aturan 1-atribut). evidence: 1:H-spikes 2:B-bald 3:H-spikes 4:B-bald 5:H-ears-long 6:H-spikes 7:H-horns 8:H-ears-long"
+ },
+ "ce40d8885eb8ab64712d1f45": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
@@ -49594,7 +49617,237 @@
   ],
   "target_points": [
    [
-    0.125,
+    0.146,
+    0.282
+   ],
+   [
+    0.6296,
+    0.7791
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 8] salah -> visual ulang [1, 7] (aturan 1-atribut). evidence: 1:B-bald 2:H-horns 3:S-spikes 4:H-horns 5:P-propeller 6:E-ears 7:B-bald 8:H-horns"
+ },
+ "b84131fa1451292128e2a478": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   2,
+   5
+  ],
+  "target_points": [
+   [
+    0.6314,
+    0.2527
+   ],
+   [
+    0.3873,
+    0.7686
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 6] salah -> visual ulang [3, 6] (aturan 1-atribut). evidence: 1:H-ears 2:H-propeller 3:B-bald 4:H-spikes 5:H-spikes 6:B-bald 7:H-spikes 8:H-propeller"
+ },
+ "e0708765145644c2bf16fc8a": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   1,
+   4
+  ],
+  "target_points": [
+   [
+    0.3566,
+    0.2798
+   ],
+   [
+    0.1359,
+    0.792
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 4] salah -> visual ulang [2, 5] (aturan 1-atribut). evidence: 1:E-ears 2:B-bald 3:P-propeller 4:H-horns 5:B-bald 6:A-antenna 7:P-propeller 8:P-propeller"
+ },
+ "844d3b2dd4443855509127da": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   0,
+   7
+  ],
+  "target_points": [
+   [
+    0.1346,
+    0.2673
+   ],
+   [
+    0.8758,
+    0.7845
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 4] salah -> visual ulang [1, 8] (aturan 1-atribut). evidence: 1:B-bald 2:Propeller 3:Ears-long 4:Antenna 5:Horns 6:Antenna 7:Horns 8:B-bald"
+ },
+ "f45c1a9d84fa6f1ce1116871": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   1,
+   7
+  ],
+  "target_points": [
+   [
+    0.3669,
+    0.2577
+   ],
+   [
+    0.8972,
+    0.7732
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 8] salah -> visual ulang [2, 8] (aturan 1-atribut). evidence: 1:H-horns 2:B-bald 3:H-horns 4:P-propeller 5:A-antenna 6:A-antenna 7:E-ears 8:B-bald"
+ },
+ "0eb0b1ad14d8cbef66b267f5": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   3,
+   6
+  ],
+  "target_points": [
+   [
+    0.8956,
+    0.2686
+   ],
+   [
+    0.6404,
+    0.774
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [5, 8] salah -> visual ulang [4, 7] (aturan 1-atribut). evidence: 1:horns 2:long-ears 3:long-ears 4:bald 5:antenna 6:propeller 7:bald 8:long-ears"
+ },
+ "e2561a264e197fb2cf3ce8d7": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   1,
+   6
+  ],
+  "target_points": [
+   [
+    0.3926,
+    0.2476
+   ],
+   [
+    0.6227,
+    0.7774
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [6, 7] salah -> visual ulang [2, 7] (aturan 1-atribut). evidence: 1:A-antenna 2:B-bald 3:H-horns 4:H-horns 5:S-spikes 6:P-propeller 7:B-bald 8:H-horns"
+ },
+ "6aa75674d55c0751389ab4c9": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   2,
+   7
+  ],
+  "target_points": [
+   [
+    0.6215,
+    0.2764
+   ],
+   [
+    0.8543,
+    0.7822
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [4, 6] salah -> visual ulang [3, 8] (aturan 1-atribut). evidence: 1:H-antenna 2:H-spikes 3:B-bald 4:H-ears-long 5:H-horns 6:H-propeller 7:H-ears-long 8:B-bald"
+ },
+ "54559077394c77e261623223": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   0,
+   3
+  ],
+  "target_points": [
+   [
+    0.1399,
+    0.2888
+   ],
+   [
+    0.85,
+    0.3003
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [4, 8] salah -> visual ulang [1, 4] (aturan 1-atribut). evidence: 1:B-bald 2:H-ears-long 3:H-ears-long 4:B-bald 5:H-horns 6:H-horns 7:H-ears-long 8:H-horns"
+ },
+ "4ee12c57c4cdfb487d4db169": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   0,
+   4
+  ],
+  "target_points": [
+   [
+    0.1156,
+    0.2801
+   ],
+   [
+    0.1424,
+    0.7601
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [4, 5] salah -> visual ulang [1, 5] (aturan 1-atribut). evidence: 1:B-bald 2:H-ears-long 3:H-spikes 4:H-propeller 5:B-bald 6:H-spikes 7:H-antenna 8:H-propeller"
+ },
+ "1f0af01029bf295142a40c3e": {
+  "key": "BIGGEST and the SMALLEST",
+  "need": 2,
+  "target_boxes": [
+   2,
+   6
+  ],
+  "target_points": [
+   [
+    0.625,
     0.25
    ],
    [
@@ -49603,59 +49856,13 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx9"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [7, 8] salah -> visual ulang [3, 7] (aturan 1-atribut). evidence: 1:L 2:M 3:biggest 4:M 5:M 6:M 7:min 8:M"
  },
- "ce40d8885eb8ab64712d1f45": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   0,
-   7
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.25
-   ],
-   [
-    0.875,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx9"
- },
- "b84131fa1451292128e2a478": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   1,
-   5
-  ],
-  "target_points": [
-   [
-    0.375,
-    0.25
-   ],
-   [
-    0.375,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx9"
- },
- "e0708765145644c2bf16fc8a": {
-  "key": "NOTHING ON THE HEAD",
+ "56b349be269d49a9698d026a": {
+  "key": "NO WINGS",
   "need": 2,
   "target_boxes": [
    0,
@@ -49672,82 +49879,13 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx9"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 5] salah -> visual ulang [1, 4] (aturan 1-atribut). evidence: 1:N-none 2:W-blue-butterfly 3:W-pink-butterfly 4:N-none 5:W-pink-butterfly 6:W-batwing 7:W-white-feather 8:W-batwing"
  },
- "844d3b2dd4443855509127da": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   0,
-   3
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.25
-   ],
-   [
-    0.875,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx9"
- },
- "f45c1a9d84fa6f1ce1116871": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   0,
-   7
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.25
-   ],
-   [
-    0.875,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx9"
- },
- "0eb0b1ad14d8cbef66b267f5": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   4,
-   7
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.75
-   ],
-   [
-    0.875,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx9"
- },
- "e2561a264e197fb2cf3ce8d7": {
-  "key": "NOTHING ON THE HEAD",
+ "25fd91aa5fb534ba91d33bfb": {
+  "key": "UPSIDE DOWN",
   "need": 2,
   "target_boxes": [
    5,
@@ -49764,148 +49902,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx9"
- },
- "6aa75674d55c0751389ab4c9": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   3,
-   5
-  ],
-  "target_points": [
-   [
-    0.875,
-    0.25
-   ],
-   [
-    0.375,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx9"
- },
- "54559077394c77e261623223": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   3,
-   7
-  ],
-  "target_points": [
-   [
-    0.875,
-    0.25
-   ],
-   [
-    0.875,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx9"
- },
- "4ee12c57c4cdfb487d4db169": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   3,
-   4
-  ],
-  "target_points": [
-   [
-    0.875,
-    0.25
-   ],
-   [
-    0.125,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx9"
- },
- "1f0af01029bf295142a40c3e": {
-  "key": "BIGGEST and the SMALLEST",
-  "need": 2,
-  "target_boxes": [
-   7,
-   6
-  ],
-  "target_points": [
-   [
-    0.875,
-    0.75
-   ],
-   [
-    0.625,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=size via manual visual harvest_nx10"
- },
- "56b349be269d49a9698d026a": {
-  "key": "NO WINGS",
-  "need": 2,
-  "target_boxes": [
-   0,
-   4
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.25
-   ],
-   [
-    0.125,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-wings via manual visual harvest_nx10"
- },
- "25fd91aa5fb534ba91d33bfb": {
-  "key": "UPSIDE DOWN",
-  "need": 2,
-  "target_boxes": [
-   1,
-   5
-  ],
-  "target_points": [
-   [
-    0.375,
-    0.25
-   ],
-   [
-    0.375,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=upside-down via manual visual harvest_nx10"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 6] salah -> visual ulang [6, 7] (aturan 1-atribut). evidence: 1:S eyes-above-mouth 2:S eye-above-mouth 3:S eyes-above-mouth 4:S eyes-above-mouth 5:S eye-above-smile 6:U mouth-above-eyes spikes-bottom 7:U mouth-above-eyes spikes-bottom 8:S eyes-above-mouth"
  },
  "e91fbdb3c49cd9f69f78e2c7": {
   "key": "NO WINGS",
@@ -49957,49 +49957,95 @@
   "key": "STRIPES",
   "need": 2,
   "target_boxes": [
-   1,
-   3
+   3,
+   7
   ],
   "target_points": [
    [
-    0.375,
+    0.875,
     0.25
    ],
    [
     0.875,
-    0.25
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual harvest_nx10"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 4] salah -> visual ulang [4, 8] (aturan 1-atribut). evidence: 1:P-plain 2:P-plain 3:P-plain 4:T-body-stripes 5:P-plain 6:P-spotted 7:P-spotted 8:T-body-stripes"
  },
  "56a24d11d2f0b50a4aa40aa1": {
   "key": "NO WINGS",
   "need": 2,
   "target_boxes": [
-   4,
-   0
+   0,
+   2
   ],
   "target_points": [
    [
     0.125,
-    0.75
+    0.25
    ],
    [
-    0.125,
+    0.625,
     0.25
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual harvest_nx10"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 5] salah -> visual ulang [1, 3] (aturan 1-atribut). evidence: 1:N-none 2:W-white-feather 3:N-none 4:W-white-feather 5:W-batwing 6:W-batwing 7:W-white-feather 8:W-pink-butterfly"
  },
  "8b503a38c2bf625ae0235773": {
+  "key": "NO WINGS",
+  "need": 2,
+  "target_boxes": [
+   1,
+   2
+  ],
+  "target_points": [
+   [
+    0.375,
+    0.25
+   ],
+   [
+    0.625,
+    0.25
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 3] salah -> visual ulang [2, 3] (aturan 1-atribut). evidence: 1:W-pink-butterfly 2:N-none 3:N-none 4:W-pink-butterfly 5:W-batwing 6:W-blue-butterfly 7:W-white-feather 8:W-pink-butterfly"
+ },
+ "61e934ce1c2cd3c44b36e9d7": {
+  "key": "UPSIDE DOWN",
+  "need": 2,
+  "target_boxes": [
+   0,
+   1
+  ],
+  "target_points": [
+   [
+    0.125,
+    0.25
+   ],
+   [
+    0.375,
+    0.25
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 5] salah -> visual ulang [1, 2] (aturan 1-atribut). evidence: 1:U mouth(frown)-above-eyes horns-bottom crop-verified 2:U mouth-above-eyes feet-top 3:S eyes-above-mouth 4:S eyes-above-smile 5:S eyes-above-smile crop-verified 6:S eye-above-mouth 7:S eye-above-mouth 8:S eyes-above-mouth"
+ },
+ "8eb8c91606c877c59d582b0b": {
   "key": "NO WINGS",
   "need": 2,
   "target_boxes": [
@@ -50017,45 +50063,22 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual harvest_nx10"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 8] salah -> visual ulang [1, 3] (aturan 1-atribut). evidence: 1:N-none 2:W-pink-butterfly 3:N-none 4:W-pink-butterfly 5:W-white-feather 6:W-blue-butterfly 7:W-white-feather 8:W-white-feather"
  },
- "61e934ce1c2cd3c44b36e9d7": {
-  "key": "UPSIDE DOWN",
+ "b47002f2cc924dc75bbe2ef0": {
+  "key": "LYING ON THEIR SIDE",
   "need": 2,
   "target_boxes": [
-   4,
-   1
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.75
-   ],
-   [
-    0.375,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=upside-down via manual visual harvest_nx10"
- },
- "8eb8c91606c877c59d582b0b": {
-  "key": "NO WINGS",
-  "need": 2,
-  "target_boxes": [
-   1,
+   5,
    7
   ],
   "target_points": [
    [
     0.375,
-    0.25
+    0.75
    ],
    [
     0.875,
@@ -50063,56 +50086,33 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual harvest_nx10"
- },
- "b47002f2cc924dc75bbe2ef0": {
-  "key": "LYING ON THEIR SIDE",
-  "need": 2,
-  "target_boxes": [
-   0,
-   2
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.25
-   ],
-   [
-    0.625,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=tilted via manual visual harvest_nx10"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 3] salah -> visual ulang [6, 8] (aturan 1-atribut). evidence: 1:S-standing 2:S-standing 3:S-standing 4:S-standing 5:S-standing 6:L-lying 7:S-standing 8:L-lying"
  },
  "9745cd70e6e6a3bc466e5acd": {
   "key": "STRIPES",
   "need": 2,
   "target_boxes": [
-   5,
-   1
+   2,
+   4
   ],
   "target_points": [
    [
-    0.375,
-    0.75
+    0.625,
+    0.25
    ],
    [
-    0.375,
-    0.25
+    0.125,
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual harvest_nx10"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 6] salah -> visual ulang [3, 5] (aturan 1-atribut). evidence: 1:P-plain 2:P-plain 3:T-body-stripes 4:P-plain 5:T-body-stripes 6:P-spotted 7:P-plain 8:P-spotted"
  },
  "121f52af2ee526f70e1ea628": {
   "key": "NOTHING ON THE HEAD",
@@ -50142,161 +50142,161 @@
   "need": 2,
   "target_boxes": [
    4,
-   7
+   6
   ],
   "target_points": [
    [
-    0.125,
-    0.75
+    0.1519,
+    0.7722
    ],
    [
-    0.875,
-    0.75
+    0.6215,
+    0.7603
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nothing (antena=tangkai dihitung aksesori)"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [5, 8] salah -> visual ulang [5, 7] (aturan 1-atribut). evidence: 1:A-antenna 2:H-horns 3:H-horns 4:S-spikes 5:B-bald 6:S-spikes 7:B-bald 8:P-propeller"
  },
  "5a64194fd0f74f04735bf59a": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   2,
-   5
+   1,
+   2
   ],
   "target_points": [
    [
-    0.625,
-    0.25
+    0.3625,
+    0.2561
    ],
    [
-    0.375,
-    0.75
+    0.6497,
+    0.2756
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nothing (antena=tangkai dihitung aksesori)"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 6] salah -> visual ulang [2, 3] (aturan 1-atribut). evidence: 1:H-antenna 2:B-bald 3:B-bald 4:H-antenna 5:H-ears-long 6:H-antenna 7:H-spikes 8:H-propeller"
  },
  "900c2f45b6b8c4a6adfb0238": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
    2,
-   5
+   4
   ],
   "target_points": [
    [
-    0.625,
-    0.25
+    0.608,
+    0.2558
    ],
    [
-    0.375,
-    0.75
+    0.1389,
+    0.7593
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nothing (antena=tangkai dihitung aksesori)"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 6] salah -> visual ulang [3, 5] (aturan 1-atribut). evidence: 1:Propeller 2:Horns 3:B-bald(zoom) 4:Antenna 5:B-bald(zoom) 6:Antenna 7:Ears-long 8:Ears-long"
  },
  "69783ab7a0aedeec67affb99": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   2,
-   4
+   4,
+   5
   ],
   "target_points": [
    [
-    0.625,
-    0.25
+    0.1103,
+    0.8031
    ],
    [
-    0.125,
-    0.75
+    0.3914,
+    0.7998
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nothing (antena=tangkai aksesori)"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 5] salah -> visual ulang [5, 6] (aturan 1-atribut). evidence: 1:H-antenna 2:H-propeller 3:H-propeller 4:H-ears-long 5:B-bald 6:B-bald 7:H-ears-long 8:H-antenna"
  },
  "ca111ed75c158ce7ffb7b525": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   2,
-   4
+   6,
+   7
   ],
   "target_points": [
    [
-    0.625,
-    0.25
+    0.6475,
+    0.7635
    ],
    [
-    0.125,
-    0.75
+    0.8652,
+    0.7573
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nothing (antena=tangkai aksesori)"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 5] salah -> visual ulang [7, 8] (aturan 1-atribut). evidence: 1:A-antenna 2:S-spikes 3:E-ears 4:E-ears 5:E-ears 6:S-spikes 7:B-bald 8:B-bald"
  },
  "9beb3b85258f04f2f2b1f2e4": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   1,
-   3
+   0,
+   5
   ],
   "target_points": [
    [
-    0.375,
-    0.25
+    0.0989,
+    0.2602
    ],
    [
-    0.875,
-    0.25
+    0.3902,
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nothing (antena=tangkai aksesori)"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 4] salah -> visual ulang [1, 6] (aturan 1-atribut). evidence: 1:B-bald 2:H-horns 3:H-horns 4:H-spikes 5:H-propeller 6:B-bald 7:H-propeller 8:H-antenna"
  },
  "590966902cefff88b2b01126": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
    2,
-   3
+   4
   ],
   "target_points": [
    [
-    0.625,
-    0.25
+    0.6192,
+    0.2888
    ],
    [
-    0.875,
-    0.25
+    0.1303,
+    0.778
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nothing (antena=tangkai aksesori)"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 4] salah -> visual ulang [3, 5] (aturan 1-atribut). evidence: 1:H-propeller 2:H-horns 3:B-bald 4:H-antenna 5:B-bald 6:H-ears-long 7:H-horns 8:H-propeller"
  },
  "e76e243f5ff8a3cda77d7006": {
   "key": "NOTHING ON THE HEAD",
@@ -50316,33 +50316,33 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nothing (definisi tangkai-antena=aksesori)"
+  "note": "kind=no-head-item via manual visual harvest_nothing (definisi tangkai-antena=aksesori) | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "40e6377fe4b79e398b9ad002": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   1,
-   4
+   5,
+   6
   ],
   "target_points": [
    [
-    0.375,
-    0.25
+    0.3847,
+    0.7697
    ],
    [
-    0.125,
-    0.75
+    0.6155,
+    0.747
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nothing (definisi tangkai-antena=aksesori)"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 5] salah -> visual ulang [6, 7] (aturan 1-atribut). evidence: 1:H-spikes 2:H-ears-long 3:H-antenna 4:H-propeller 5:H-propeller 6:B-bald 7:B-bald 8:H-spikes"
  },
  "31158b519451d1fb42e6e6c5": {
   "key": "NOTHING ON THE HEAD",
@@ -50372,184 +50372,184 @@
   "need": 2,
   "target_boxes": [
    0,
-   3
+   7
   ],
   "target_points": [
    [
-    0.125,
-    0.25
+    0.1498,
+    0.2606
    ],
    [
-    0.875,
-    0.25
+    0.855,
+    0.7557
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nothing (definisi tangkai-antena=aksesori)"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 4] salah -> visual ulang [1, 8] (aturan 1-atribut). evidence: 1:B-bald 2:H-ears 3:H-horns 4:H-propeller 5:H-horns 6:H-ears 7:H-horns 8:B-bald"
  },
  "c9b62e89a907696c6c41c197": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   1,
-   4
+   5,
+   7
   ],
   "target_points": [
    [
-    0.375,
-    0.25
+    0.3491,
+    0.7803
    ],
    [
-    0.125,
-    0.75
+    0.8531,
+    0.767
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx11 (antena=tangkai aksesori)"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 5] salah -> visual ulang [6, 8] (aturan 1-atribut). evidence: 1:H-horns 2:H-propeller 3:H-propeller 4:H-spikes 5:H-antenna 6:B-bald 7:H-ears 8:B-bald"
  },
  "571d2dcf727646c55874b32a": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   2,
-   5
+   5,
+   6
   ],
   "target_points": [
    [
-    0.625,
-    0.25
+    0.3817,
+    0.7616
    ],
    [
-    0.375,
-    0.75
+    0.6038,
+    0.7533
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx11 (antena=tangkai aksesori)"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 6] salah -> visual ulang [6, 7] (aturan 1-atribut). evidence: 1:H-spikes 2:H-horns 3:H-spikes 4:H-propeller 5:H-antenna 6:B-bald 7:B-bald 8:H-horns"
  },
  "b95e88625ca5dc8398f704ec": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   0,
-   5
+   3,
+   7
   ],
   "target_points": [
    [
-    0.125,
-    0.25
+    0.8902,
+    0.2738
    ],
    [
-    0.375,
-    0.75
+    0.8576,
+    0.7483
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx11 (antena=tangkai aksesori)"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 6] salah -> visual ulang [4, 8] (aturan 1-atribut). evidence: 1:H-antenna 2:H-antenna 3:H-antenna 4:B-bald 5:H-ears 6:H-ears 7:H-spikes 8:B-bald"
  },
  "a400e82a4397ecce9fec3a04": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   0,
-   2
+   3,
+   4
   ],
   "target_points": [
    [
-    0.125,
-    0.25
+    0.8948,
+    0.2533
    ],
    [
-    0.625,
-    0.25
+    0.1419,
+    0.7549
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx11 (antena=tangkai aksesori)"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 3] salah -> visual ulang [4, 5] (aturan 1-atribut). evidence: 1:H-horns 2:H-horns 3:H-propeller 4:B-bald 5:B-bald 6:H-ears 7:H-spikes 8:H-spikes"
  },
  "6ca71a0de1b494ff08b6327d": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   3,
-   5
+   4,
+   7
   ],
   "target_points": [
    [
-    0.875,
-    0.25
+    0.1066,
+    0.7986
    ],
    [
-    0.375,
-    0.75
+    0.8895,
+    0.7713
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx11 (antena=tangkai aksesori)"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [4, 6] salah -> visual ulang [5, 8] (aturan 1-atribut). evidence: 1:H-spikes 2:H-propeller 3:H-ears-long 4:H-propeller 5:B-bald 6:H-ears-long 7:H-spikes 8:B-bald"
  },
  "1330aaeb043d065080f14526": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   1,
-   4
+   5,
+   6
   ],
   "target_points": [
    [
-    0.375,
-    0.25
+    0.355,
+    0.7978
    ],
    [
-    0.125,
-    0.75
+    0.6025,
+    0.7885
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx11 (antena=tangkai aksesori)"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 5] salah -> visual ulang [6, 7] (aturan 1-atribut). evidence: 1:spikes 2:horns 3:antenna 4:long-ears 5:long-ears 6:bald 7:bald 8:spikes"
  },
  "82503b08c1871dbd5b104fd7": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   2,
-   4
+   3,
+   7
   ],
   "target_points": [
    [
-    0.625,
-    0.25
+    0.8566,
+    0.2562
    ],
    [
-    0.125,
-    0.75
+    0.8516,
+    0.7584
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx11 (antena=tangkai aksesori)"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 5] salah -> visual ulang [4, 8] (aturan 1-atribut). evidence: 1:Antenna 2:Propeller 3:Horns 4:B-bald 5:Antenna 6:Horns 7:Propeller 8:B-bald"
  },
  "35364bcb4ec85611d3b32b9d": {
   "key": "NOTHING ON THE HEAD",
@@ -50578,54 +50578,100 @@
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   5,
+   0,
    1
   ],
   "target_points": [
    [
-    0.375,
-    0.75
+    0.1268,
+    0.2484
    ],
    [
-    0.375,
-    0.25
+    0.3821,
+    0.2737
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx11 (antena=tangkai aksesori)"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 6] salah -> visual ulang [1, 2] (aturan 1-atribut). evidence: 1:B-bald 2:B-bald 3:Ears-long 4:Propeller 5:Antenna 6:Ears-long 7:Spikes 8:Horns"
  },
  "3e4de23d7f26b44b0461a31f": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   7,
-   0
+   2,
+   5
   ],
   "target_points": [
    [
-    0.875,
-    0.75
+    0.6102,
+    0.2954
    ],
    [
-    0.125,
-    0.25
+    0.3643,
+    0.7528
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx11 (antena=tangkai aksesori)"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 8] salah -> visual ulang [3, 6] (aturan 1-atribut). evidence: 1:H-propeller 2:H-spikes 3:B-bald 4:H-antenna 5:H-horns 6:B-bald 7:H-ears-long 8:H-propeller"
  },
  "dbb1bfbe80555872f021cb1d": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
    5,
-   2
+   6
+  ],
+  "target_points": [
+   [
+    0.3604,
+    0.7485
+   ],
+   [
+    0.6047,
+    0.7941
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 6] salah -> visual ulang [6, 7] (aturan 1-atribut). evidence: 1:H-horns 2:E-ears 3:A-antenna 4:P-propeller 5:P-propeller 6:B-bald 7:B-bald 8:P-propeller"
+ },
+ "1d08d2c1d9de887541b24e31": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   2,
+   4
+  ],
+  "target_points": [
+   [
+    0.621,
+    0.2903
+   ],
+   [
+    0.1208,
+    0.7814
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 3] salah -> visual ulang [3, 5] (aturan 1-atribut). evidence: 1:antenna 2:long-ears 3:bald 4:antenna 5:bald 6:propeller 7:horns 8:spikes"
+ },
+ "d7d68dc8f61835e78f849d7e": {
+  "key": "UPSIDE DOWN",
+  "need": 2,
+  "target_boxes": [
+   5,
+   7
   ],
   "target_points": [
    [
@@ -50633,72 +50679,26 @@
     0.75
    ],
    [
-    0.625,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx11 (antena=tangkai aksesori)"
- },
- "1d08d2c1d9de887541b24e31": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   0,
-   2
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.25
-   ],
-   [
-    0.625,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx11 (antena=tangkai aksesori)"
- },
- "d7d68dc8f61835e78f849d7e": {
-  "key": "UPSIDE DOWN",
-  "need": 2,
-  "target_boxes": [
-   0,
-   7
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.25
-   ],
-   [
     0.875,
     0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=upside-down via manual visual harvest_nx12"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 8] salah -> visual ulang [6, 8] (aturan 1-atribut). evidence: 1:S eye-above-smile horns-top crop-verified 2:S eyes-above-mouth 3:S eyes-above-mouth 4:S eyes-above-mouth 5:S eyes-above-mouth 6:U mouth-above-eyes ears-bottom 7:S eye-above-mouth 8:U mouth-above-eyes horns-bottom"
  },
  "f569ed689cbadfa8b9effe5f": {
   "key": "LYING ON THEIR SIDE",
   "need": 2,
   "target_boxes": [
-   2,
+   3,
    6
   ],
   "target_points": [
    [
-    0.625,
+    0.875,
     0.25
    ],
    [
@@ -50707,10 +50707,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual harvest_nx12"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 7] salah -> visual ulang [4, 7] (aturan 1-atribut). evidence: 1:S 2:S 3:S 4:L 5:S 6:S 7:L 8:S"
  },
  "de03c1103fd671ccca13a2a8": {
   "key": "STRIPES",
@@ -50730,10 +50730,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual harvest_nx12"
+  "note": "kind=stripes via manual visual harvest_nx12 | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "63d733665ceb7c1f28f73deb": {
   "key": "STRIPES",
@@ -50762,123 +50762,77 @@
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   2,
-   3
+   1,
+   5
   ],
   "target_points": [
    [
-    0.625,
+    0.375,
     0.25
    ],
    [
-    0.875,
-    0.25
+    0.375,
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx12"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 4] salah -> visual ulang [2, 6] (aturan 1-atribut). evidence: 1:antenna 2:bald 3:propeller 4:propeller 5:antenna 6:bald 7:horns 8:propeller"
  },
  "f4cd3e8f5a509076c4f804f9": {
   "key": "LYING ON THEIR SIDE",
   "need": 2,
   "target_boxes": [
-   0,
-   1
+   2,
+   7
   ],
   "target_points": [
    [
-    0.125,
+    0.625,
     0.25
    ],
    [
-    0.375,
-    0.25
+    0.875,
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual harvest_nx12"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 2] salah -> visual ulang [3, 8] (aturan 1-atribut). evidence: 1:S 2:S 3:L 4:S 5:S 6:S 7:S 8:L"
  },
  "e1e4c19d618c8b3b03562452": {
   "key": "NO WINGS",
   "need": 2,
   "target_boxes": [
-   0,
-   5
+   1,
+   3
   ],
   "target_points": [
    [
-    0.125,
+    0.375,
     0.25
    ],
    [
-    0.375,
-    0.75
+    0.875,
+    0.25
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual harvest_nx12"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 6] salah -> visual ulang [2, 4] (aturan 1-atribut). evidence: 1:W-white-feather 2:N-none 3:W-batwing 4:N-none 5:W-batwing 6:W-white-feather 7:W-pink-butterfly 8:W-white-feather"
  },
  "4622532ba6945b2b8e9ca731": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   7,
-   2
-  ],
-  "target_points": [
-   [
-    0.875,
-    0.75
-   ],
-   [
-    0.625,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx12"
- },
- "e1861d0f3c6bddc7751bb357": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   7,
-   5
-  ],
-  "target_points": [
-   [
-    0.875,
-    0.75
-   ],
-   [
-    0.375,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx12"
- },
- "d959af07f2c4e84a343f3714": {
-  "key": "LYING ON THEIR SIDE",
-  "need": 2,
-  "target_boxes": [
    4,
-   5
+   6
   ],
   "target_points": [
    [
@@ -50886,15 +50840,61 @@
     0.75
    ],
    [
+    0.625,
+    0.75
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 8] salah -> visual ulang [5, 7] (aturan 1-atribut). evidence: 1:H-spikes 2:H-antenna 3:H-antenna 4:H-horns 5:B-bald 6:H-ears-long 7:B-bald 8:H-ears-long"
+ },
+ "e1861d0f3c6bddc7751bb357": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   4,
+   6
+  ],
+  "target_points": [
+   [
+    0.125,
+    0.75
+   ],
+   [
+    0.625,
+    0.75
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [6, 8] salah -> visual ulang [5, 7] (aturan 1-atribut). evidence: 1:H-horns 2:E-ears 3:E-ears 4:A-antenna 5:B-bald 6:S-spikes 7:B-bald 8:E-ears"
+ },
+ "d959af07f2c4e84a343f3714": {
+  "key": "LYING ON THEIR SIDE",
+  "need": 2,
+  "target_boxes": [
+   1,
+   5
+  ],
+  "target_points": [
+   [
+    0.375,
+    0.25
+   ],
+   [
     0.375,
     0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual harvest_nx12"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [5, 6] salah -> visual ulang [2, 6] (aturan 1-atribut). evidence: 1:S-standing 2:L-lying 3:S-standing 4:S-standing 5:S-standing 6:L-lying 7:S-standing 8:S-standing"
  },
  "9157e39c62b552d9860e9ade": {
   "key": "BIGGEST and the SMALLEST",
@@ -50969,35 +50969,35 @@
   "key": "NO WINGS",
   "need": 2,
   "target_boxes": [
-   1,
-   3
+   2,
+   5
   ],
   "target_points": [
    [
-    0.375,
+    0.625,
     0.25
    ],
    [
-    0.875,
-    0.25
+    0.375,
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual harvest_nx13"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 4] salah -> visual ulang [3, 6] (aturan 1-atribut). evidence: 1:W-blue-butterfly 2:W-white-feather 3:N-none 4:W-batwing 5:W-pink-butterfly 6:N-none 7:W-pink-butterfly 8:W-batwing"
  },
  "6d4233226d21a2b0dc9569f6": {
   "key": "STRIPES",
   "need": 2,
   "target_boxes": [
-   0,
+   2,
    7
   ],
   "target_points": [
    [
-    0.125,
+    0.625,
     0.25
    ],
    [
@@ -51006,45 +51006,45 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual harvest_nx13"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 8] salah -> visual ulang [3, 8] (aturan 1-atribut). evidence: 1:P-plain 2:P-spotted 3:T-body-stripes 4:P-spotted 5:P-plain 6:P-spotted 7:P-plain 8:T-body-stripes"
  },
  "37980ee082e151615d29b95e": {
   "key": "BIGGEST and the SMALLEST",
   "need": 2,
   "target_boxes": [
-   4,
-   3
+   1,
+   4
   ],
   "target_points": [
    [
-    0.125,
-    0.75
+    0.375,
+    0.25
    ],
    [
-    0.875,
-    0.25
+    0.125,
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual harvest_nx13"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [4, 5] salah -> visual ulang [2, 5] (aturan 1-atribut). evidence: rank:5>8>3>7>4>6>1>2"
  },
  "95433767462b05fc0f4efc37": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   4,
+   2,
    3
   ],
   "target_points": [
    [
-    0.125,
-    0.75
+    0.625,
+    0.25
    ],
    [
     0.875,
@@ -51052,21 +51052,21 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx13"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [4, 5] salah -> visual ulang [3, 4] (aturan 1-atribut). evidence: 1:Propeller 2:Antenna 3:B-bald 4:B-bald 5:Horns 6:Horns 7:Antenna 8:Ears-long"
  },
  "f63c96de74e18fef2bfc7061": {
   "key": "BIGGEST and the SMALLEST",
   "need": 2,
   "target_boxes": [
-   3,
+   1,
    7
   ],
   "target_points": [
    [
-    0.875,
+    0.375,
     0.25
    ],
    [
@@ -51075,45 +51075,45 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual harvest_nx13"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [4, 8] salah -> visual ulang [2, 8] (aturan 1-atribut). evidence: rank:8>6>4>1>7>3>5>2"
  },
  "0ce6e2ebf0fe6ac35f7a4a3e": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   2,
-   3
+   0,
+   5
   ],
   "target_points": [
    [
-    0.625,
+    0.125,
     0.25
    ],
    [
-    0.875,
-    0.25
+    0.375,
+    0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual harvest_nx13"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 4] salah -> visual ulang [1, 6] (aturan 1-atribut). evidence: 1:bald 2:long-ears 3:antenna 4:antenna 5:horns 6:bald 7:antenna 8:horns"
  },
  "379a822e251da860a28bfc0d": {
   "key": "BIGGEST and the SMALLEST",
   "need": 2,
   "target_boxes": [
-   4,
+   1,
    6
   ],
   "target_points": [
    [
-    0.125,
-    0.75
+    0.375,
+    0.25
    ],
    [
     0.625,
@@ -51121,335 +51121,13 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=size via manual visual harvest_nx13"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [5, 7] salah -> visual ulang [2, 7] (aturan 1-atribut). evidence: rank:2>8>6>1>3>4>5>7"
  },
  "eab5ab8b0b9bdb5a51d2ad1b": {
   "key": "NO WINGS",
-  "need": 2,
-  "target_boxes": [
-   6,
-   1
-  ],
-  "target_points": [
-   [
-    0.625,
-    0.75
-   ],
-   [
-    0.375,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-wings via manual visual harvest_nx13"
- },
- "88f3c477aede87016916090e": {
-  "key": "BIGGEST and the SMALLEST",
-  "need": 2,
-  "target_boxes": [
-   7,
-   2
-  ],
-  "target_points": [
-   [
-    0.875,
-    0.75
-   ],
-   [
-    0.625,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=size via manual visual harvest_nx13"
- },
- "85fed901f7093f2244b5eb8f": {
-  "key": "LYING ON THEIR SIDE",
-  "need": 2,
-  "target_boxes": [
-   5,
-   4
-  ],
-  "target_points": [
-   [
-    0.375,
-    0.75
-   ],
-   [
-    0.125,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=tilted via manual visual harvest_nx13"
- },
- "435831face42da5c7d10e643": {
-  "key": "UPSIDE DOWN",
-  "need": 2,
-  "target_boxes": [
-   6,
-   7
-  ],
-  "target_points": [
-   [
-    0.625,
-    0.75
-   ],
-   [
-    0.875,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=upside-down via manual visual harvest_nx13"
- },
- "d26996376bd7c978ddf05922": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   3,
-   4
-  ],
-  "target_points": [
-   [
-    0.875,
-    0.25
-   ],
-   [
-    0.125,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual verify_batch (antena=tangkai aksesori)"
- },
- "a002230843c8d52a7a3fcfcc": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   4,
-   6
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.75
-   ],
-   [
-    0.625,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual verify_batch (antena=tangkai aksesori)"
- },
- "9c874b37073e5518a3ab59c2": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   2,
-   3
-  ],
-  "target_points": [
-   [
-    0.625,
-    0.25
-   ],
-   [
-    0.875,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual verify_batch (antena=tangkai aksesori)"
- },
- "efd414bee046d4f00d948f60": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   0,
-   3
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.25
-   ],
-   [
-    0.875,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual verify_batch (antena=tangkai aksesori)"
- },
- "124cdf474c5d5919f941ba8b": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   2,
-   3
-  ],
-  "target_points": [
-   [
-    0.625,
-    0.25
-   ],
-   [
-    0.875,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual verify_batch (antena=tangkai aksesori)"
- },
- "c8cfb285e919b3d36f76265c": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   7,
-   1
-  ],
-  "target_points": [
-   [
-    0.875,
-    0.75
-   ],
-   [
-    0.375,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual verify_batch (antena=tangkai aksesori)"
- },
- "12a70bc68b63b77d667a39b0": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   4,
-   0
-  ],
-  "target_points": [
-   [
-    0.125,
-    0.75
-   ],
-   [
-    0.125,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual verify_batch (antena=tangkai aksesori)"
- },
- "97e29ac62dd6f5ba163a0652": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   3,
-   1
-  ],
-  "target_points": [
-   [
-    0.875,
-    0.25
-   ],
-   [
-    0.375,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual verify_batch (antena=tangkai aksesori)"
- },
- "296a7ac1799b646172a3f0a8": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   1,
-   2
-  ],
-  "target_points": [
-   [
-    0.375,
-    0.25
-   ],
-   [
-    0.625,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual verify_batch (antena=tangkai aksesori)"
- },
- "f89e523a60ec79f0c33b0d5f": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   6,
-   2
-  ],
-  "target_points": [
-   [
-    0.625,
-    0.75
-   ],
-   [
-    0.625,
-    0.25
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual verify_batch (antena=tangkai aksesori)"
- },
- "f71941709a12fcaa99ece20a": {
-  "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
    2,
@@ -51466,17 +51144,17 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual verify_batch (antena=tangkai aksesori)"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 7] salah -> visual ulang [3, 6] (aturan 1-atribut). evidence: 1:W(butterfly) 2:W(bat) 3:N 4:W(bat) 5:W(feather) 6:N 7:W(feather) 8:W(butterfly)"
  },
- "b48f51a3b6529e0f711ab6d1": {
-  "key": "NOTHING ON THE HEAD",
+ "88f3c477aede87016916090e": {
+  "key": "BIGGEST and the SMALLEST",
   "need": 2,
   "target_boxes": [
    0,
-   4
+   5
   ],
   "target_points": [
    [
@@ -51484,15 +51162,337 @@
     0.25
    ],
    [
-    0.125,
+    0.375,
     0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual verify_batch (antena=tangkai aksesori)"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 8] salah -> visual ulang [1, 6] (aturan 1-atribut). evidence: rank:1>3>7>4>8>2>5>6"
+ },
+ "85fed901f7093f2244b5eb8f": {
+  "key": "LYING ON THEIR SIDE",
+  "need": 2,
+  "target_boxes": [
+   3,
+   5
+  ],
+  "target_points": [
+   [
+    0.875,
+    0.25
+   ],
+   [
+    0.375,
+    0.75
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [5, 6] salah -> visual ulang [4, 6] (aturan 1-atribut). evidence: 1:S-standing 2:S-standing 3:S-standing 4:L-lying 5:S-standing 6:L-lying 7:S-standing 8:S-standing"
+ },
+ "435831face42da5c7d10e643": {
+  "key": "UPSIDE DOWN",
+  "need": 2,
+  "target_boxes": [
+   3,
+   7
+  ],
+  "target_points": [
+   [
+    0.875,
+    0.25
+   ],
+   [
+    0.875,
+    0.75
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [7, 8] salah -> visual ulang [4, 8] (aturan 1-atribut). evidence: 1:S eyes-above-mouth 2:S eyes-above-mouth 3:S eye-above-mouth 4:U mouth-above-eyes ears-bottom 5:S eyes-above-smile 6:S eye-above-mouth 7:S eye-above-mouth 8:U mouth-above-eye ears-bottom"
+ },
+ "d26996376bd7c978ddf05922": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   1,
+   3
+  ],
+  "target_points": [
+   [
+    0.3613,
+    0.2863
+   ],
+   [
+    0.8717,
+    0.278
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [4, 5] salah -> visual ulang [2, 4] (aturan 1-atribut). evidence: 1:A-antenna 2:B-bald 3:E-ears 4:B-bald 5:A-antenna 6:S-spikes 7:S-spikes 8:H-horns"
+ },
+ "a002230843c8d52a7a3fcfcc": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   1,
+   6
+  ],
+  "target_points": [
+   [
+    0.3784,
+    0.2729
+   ],
+   [
+    0.6375,
+    0.7818
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [5, 7] salah -> visual ulang [2, 7] (aturan 1-atribut). evidence: 1:H-antenna 2:B-bald 3:H-propeller 4:H-ears 5:H-antenna 6:H-spikes 7:B-bald 8:H-propeller"
+ },
+ "9c874b37073e5518a3ab59c2": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   4,
+   6
+  ],
+  "target_points": [
+   [
+    0.1442,
+    0.7851
+   ],
+   [
+    0.6128,
+    0.7972
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 4] salah -> visual ulang [5, 7] (aturan 1-atribut). evidence: 1:H-propeller 2:H-horns 3:H-antenna 4:H-ears 5:B-bald 6:H-antenna 7:B-bald 8:H-antenna"
+ },
+ "efd414bee046d4f00d948f60": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   3,
+   5
+  ],
+  "target_points": [
+   [
+    0.8504,
+    0.2862
+   ],
+   [
+    0.3858,
+    0.777
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 4] salah -> visual ulang [4, 6] (aturan 1-atribut). evidence: 1:A-antenna 2:H-horns 3:A-antenna 4:B-bald 5:P-propeller 6:B-bald 7:E-ears 8:P-propeller"
+ },
+ "124cdf474c5d5919f941ba8b": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   3,
+   5
+  ],
+  "target_points": [
+   [
+    0.8559,
+    0.2704
+   ],
+   [
+    0.4012,
+    0.7953
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 4] salah -> visual ulang [4, 6] (aturan 1-atribut). evidence: 1:antenna 2:spikes 3:antenna 4:bald 5:antenna 6:bald 7:antenna 8:horns"
+ },
+ "c8cfb285e919b3d36f76265c": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   1,
+   4
+  ],
+  "target_points": [
+   [
+    0.3644,
+    0.2498
+   ],
+   [
+    0.1137,
+    0.7575
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 8] salah -> visual ulang [2, 5] (aturan 1-atribut). evidence: 1:H-ears 2:B-bald 3:H-spikes 4:H-horns 5:B-bald 6:H-ears 7:H-ears 8:H-propeller"
+ },
+ "12a70bc68b63b77d667a39b0": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   2,
+   5
+  ],
+  "target_points": [
+   [
+    0.6279,
+    0.3034
+   ],
+   [
+    0.3849,
+    0.7757
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 5] salah -> visual ulang [3, 6] (aturan 1-atribut). evidence: 1:antenna 2:spikes 3:bald 4:antenna 5:spikes 6:bald 7:horns 8:spikes"
+ },
+ "97e29ac62dd6f5ba163a0652": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   1,
+   4
+  ],
+  "target_points": [
+   [
+    0.3792,
+    0.2726
+   ],
+   [
+    0.1078,
+    0.7852
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 4] salah -> visual ulang [2, 5] (aturan 1-atribut). evidence: 1:Ears-long 2:B-bald(zoom) 3:Spikes 4:Antenna 5:B-bald(zoom) 6:Antenna 7:Horns 8:Antenna"
+ },
+ "296a7ac1799b646172a3f0a8": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   0,
+   5
+  ],
+  "target_points": [
+   [
+    0.1366,
+    0.2589
+   ],
+   [
+    0.3828,
+    0.7735
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 3] salah -> visual ulang [1, 6] (aturan 1-atribut). evidence: 1:bald 2:propeller 3:propeller 4:spikes 5:spikes 6:bald 7:propeller 8:spikes"
+ },
+ "f89e523a60ec79f0c33b0d5f": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   1,
+   4
+  ],
+  "target_points": [
+   [
+    0.3903,
+    0.292
+   ],
+   [
+    0.1197,
+    0.7683
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 7] salah -> visual ulang [2, 5] (aturan 1-atribut). evidence: 2 green bald smooth dome, 5 red bald smooth dome; 1 spikes,3 antennae,4 horns,6 spikes,7 propeller,8 spikes disqualify. Archived 3 and 7 have head items."
+ },
+ "f71941709a12fcaa99ece20a": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   2,
+   3
+  ],
+  "target_points": [
+   [
+    0.6459,
+    0.2734
+   ],
+   [
+    0.8964,
+    0.2894
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 6] salah -> visual ulang [3, 4] (aturan 1-atribut). evidence: 3 red bald smooth dome, 4 purple bald smooth dome; 1-2 horns,5 propeller,6 red spikes,7 antennae,8 propeller disqualify. Archived 6 has spikes."
+ },
+ "b48f51a3b6529e0f711ab6d1": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   0,
+   1
+  ],
+  "target_points": [
+   [
+    0.123,
+    0.2956
+   ],
+   [
+    0.3908,
+    0.2787
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [1, 5] salah -> visual ulang [1, 2] (aturan 1-atribut). evidence: 1:B-bald 2:B-bald 3:H-ears 4:H-spikes 5:H-ears 6:H-ears 7:H-horns 8:H-ears"
  },
  "7216487401e09d479f23c462": {
   "key": "UPSIDE DOWN",
@@ -51650,10 +51650,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 4:kepala polos ungu;7:kepala polos ungu"
+  "note": "kind=no-head-item via manual visual subagent: 4:kepala polos ungu;7:kepala polos ungu | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "1525ecd0911094408ce3ed13": {
   "key": "UPSIDE DOWN",
@@ -52166,7 +52166,7 @@
   "need": 2,
   "target_boxes": [
    3,
-   5
+   7
   ],
   "target_points": [
    [
@@ -52174,15 +52174,15 @@
     0.25
    ],
    [
-    0.375,
+    0.875,
     0.75
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=tilted via manual visual subagent: 4:berbaring menyamping horizontal;6:berbaring menyamping horizontal"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [4, 6] salah -> visual ulang [4, 8] (aturan 1-atribut). evidence: 1:S-standing 2:S-standing 3:S-standing 4:L-lying 5:S-standing 6:S-standing 7:S-standing 8:L-lying"
  },
  "cbf03833ba1664015c7a5f9a": {
   "key": "UPSIDE DOWN",
@@ -52524,10 +52524,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 4:kepala polos ungu sayap putih;7:kepala polos teal"
+  "note": "kind=no-head-item via manual visual subagent: 4:kepala polos ungu sayap putih;7:kepala polos teal | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "8683f895cc224cb1172bb063": {
   "key": "NOTHING ON THE HEAD",
@@ -52547,10 +52547,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 1:kepala polos oranye;2:kepala polos merah sayap putih"
+  "note": "kind=no-head-item via manual visual subagent: 1:kepala polos oranye;2:kepala polos merah sayap putih | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "08e6bbd7f167d82f1321c94e": {
   "key": "UPSIDE DOWN",
@@ -52984,21 +52984,21 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=stripes via manual visual subagent: 6:merah rambut garis horizontal jelas;7:ungu baling garis horizontal jelas"
+  "note": "kind=stripes via manual visual subagent: 6:merah rambut garis horizontal jelas;7:ungu baling garis horizontal jelas | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "c567c3a51e9859c0df574fb4": {
   "key": "NO WINGS",
   "need": 2,
   "target_boxes": [
-   3,
+   0,
    6
   ],
   "target_points": [
    [
-    0.875,
+    0.125,
     0.25
    ],
    [
@@ -53007,10 +53007,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-wings via manual visual subagent: 4:kuning antena tanpa sayap;7:merah antena tanpa sayap"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [4, 7] salah -> visual ulang [1, 7] (aturan 1-atribut). evidence: 1:N-none 2:W-pink-butterfly 3:W-batwing 4:W-batwing 5:W-batwing 6:W-blue-butterfly 7:N-none 8:W-white-feather"
  },
  "156328beb11a273a2106e010": {
   "key": "NO WINGS",
@@ -53053,33 +53053,33 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 2:biru kepala polos sayap pink;3:oranye kepala polos sayap ungu"
+  "note": "kind=no-head-item via manual visual subagent: 2:biru kepala polos sayap pink;3:oranye kepala polos sayap ungu | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "47cf260cb9a6f6d0aa26ec2f": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   2,
-   6
+   6,
+   7
   ],
   "target_points": [
    [
-    0.625,
-    0.25
+    0.6068,
+    0.8025
    ],
    [
-    0.625,
-    0.75
+    0.8809,
+    0.7932
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 3:biru telinga panjang polos;7:ungu kepala polos"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 7] salah -> visual ulang [7, 8] (aturan 1-atribut). evidence: 1:H-horns 2:H-horns 3:H-ears-long 4:H-spikes 5:H-horns 6:H-spikes 7:B-bald 8:B-bald"
  },
  "d5b8d49050df72e0a5bc5437": {
   "key": "NOTHING ON THE HEAD",
@@ -53099,10 +53099,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 7:merah kepala polos;8:pink garis kepala polos"
+  "note": "kind=no-head-item via manual visual subagent: 7:merah kepala polos;8:pink garis kepala polos | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "c58558c25dab86d91bbb9989": {
   "key": "NOTHING ON THE HEAD",
@@ -53122,10 +53122,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 4:oranye kepala polos;8:teal kepala polos"
+  "note": "kind=no-head-item via manual visual subagent: 4:oranye kepala polos;8:teal kepala polos | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "a977c7fd3438eae13873f579": {
   "key": "NOTHING ON THE HEAD",
@@ -53145,10 +53145,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 3:merah kepala polos sayap biru;4:oranye kepala polos sayap pink"
+  "note": "kind=no-head-item via manual visual subagent: 3:merah kepala polos sayap biru;4:oranye kepala polos sayap pink | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "7dee4b6a683085decd619fd7": {
   "key": "NOTHING ON THE HEAD",
@@ -53168,10 +53168,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 1:oranye kepala polos;2:merah kepala polos sayap putih"
+  "note": "kind=no-head-item via manual visual subagent: 1:oranye kepala polos;2:merah kepala polos sayap putih | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "6920fead95235befdf0d37ad": {
   "key": "NOTHING ON THE HEAD",
@@ -53214,10 +53214,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 7:hijau kepala polos;8:biru garis kepala polos"
+  "note": "kind=no-head-item via manual visual subagent: 7:hijau kepala polos;8:biru garis kepala polos | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "e1e418fc753fb186acdfb2ba": {
   "key": "NOTHING ON THE HEAD",
@@ -53237,10 +53237,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 2:teal kepala polos;4:kuning kepala polos"
+  "note": "kind=no-head-item via manual visual subagent: 2:teal kepala polos;4:kuning kepala polos | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "8adef4592ae10a18ca16a3fb": {
   "key": "NOTHING ON THE HEAD",
@@ -53260,10 +53260,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 5:merah kepala polos;7:ungu kepala polos sayap pink"
+  "note": "kind=no-head-item via manual visual subagent: 5:merah kepala polos;7:ungu kepala polos sayap pink | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "0be2f340fa48c2787da45e28": {
   "key": "NOTHING ON THE HEAD",
@@ -53329,10 +53329,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 4:hijau kepala polos sayap pink;6:merah kepala polos sayap ungu"
+  "note": "kind=no-head-item via manual visual subagent: 4:hijau kepala polos sayap pink;6:merah kepala polos sayap ungu | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "cad6a39f85c6bf90e97b26ce": {
   "key": "NOTHING ON THE HEAD",
@@ -53352,10 +53352,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 3:oranye kepala polos;6:pink kepala polos"
+  "note": "kind=no-head-item via manual visual subagent: 3:oranye kepala polos;6:pink kepala polos | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "a6d983c92f37208cbb1118df": {
   "key": "NOTHING ON THE HEAD",
@@ -53375,10 +53375,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 2:kuning kepala polos sayap putih;6:biru kepala polos"
+  "note": "kind=no-head-item via manual visual subagent: 2:kuning kepala polos sayap putih;6:biru kepala polos | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "41504ca6728adbae9c641ab0": {
   "key": "NOTHING ON THE HEAD",
@@ -53431,46 +53431,46 @@
   "need": 2,
   "target_boxes": [
    1,
-   7
+   4
   ],
   "target_points": [
    [
-    0.375,
-    0.25
+    0.3729,
+    0.3028
    ],
    [
-    0.875,
-    0.75
+    0.143,
+    0.7498
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 2:oranye kepala polos;8:hijau telinga panjang polos"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 8] salah -> visual ulang [2, 5] (aturan 1-atribut). evidence: 1:H-spikes 2:B-bald 3:H-horns 4:H-antenna 5:B-bald 6:H-antenna 7:H-propeller 8:H-ears-long"
  },
  "f813b518ef233e1ceb85826b": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
    3,
-   7
+   4
   ],
   "target_points": [
    [
-    0.875,
-    0.25
+    0.865,
+    0.2791
    ],
    [
-    0.875,
-    0.75
+    0.1129,
+    0.7853
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 4:ungu kepala polos sayap putih;8:merah telinga panjang polos"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [4, 8] salah -> visual ulang [4, 5] (aturan 1-atribut). evidence: 4 purple bald smooth dome (crop confirmed, wings are side), 5 blue bald smooth dome; 1 antennae,2 spikes,3 antennae,6 spikes,7 antennae,8 ears disqualify. Archived 8 has ears."
  },
  "7425979ae425b171a4a9b3f6": {
   "key": "NOTHING ON THE HEAD",
@@ -53490,10 +53490,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 1:oranye kepala polos sayap pink;2:merah kepala polos sayap ungu"
+  "note": "kind=no-head-item via manual visual subagent: 1:oranye kepala polos sayap pink;2:merah kepala polos sayap ungu | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "a7d048f743aa9a5c1f6e4e98": {
   "key": "NOTHING ON THE HEAD",
@@ -53513,10 +53513,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 4:oranye kepala polos;5:biru kepala polos"
+  "note": "kind=no-head-item via manual visual subagent: 4:oranye kepala polos;5:biru kepala polos | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "005faa8a239e9eb9b5f7c7af": {
   "key": "NOTHING ON THE HEAD",
@@ -53582,10 +53582,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 2:teal kepala polos;5:oranye kepala polos sayap putih"
+  "note": "kind=no-head-item via manual visual subagent: 2:teal kepala polos;5:oranye kepala polos sayap putih | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "83c790fa5735506f31fa07a3": {
   "key": "NOTHING ON THE HEAD",
@@ -53605,10 +53605,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 2:ungu lebar kepala polos sayap pink;4:merah kepala polos sayap ungu"
+  "note": "kind=no-head-item via manual visual subagent: 2:ungu lebar kepala polos sayap pink;4:merah kepala polos sayap ungu | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "7c4c51a26fa9a846729125ab": {
   "key": "NOTHING ON THE HEAD",
@@ -53628,10 +53628,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 1:merah kepala polos sayap putih;4:oranye kepala polos sayap ungu"
+  "note": "kind=no-head-item via manual visual subagent: 1:merah kepala polos sayap putih;4:oranye kepala polos sayap ungu | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "ee4732cc4b1015438fd4d525": {
   "key": "NOTHING ON THE HEAD",
@@ -53651,10 +53651,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 7:merah kepala polos;8:merah kecil kepala polos"
+  "note": "kind=no-head-item via manual visual subagent: 7:merah kepala polos;8:merah kecil kepala polos | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "2885ce4a53efa8114c5131f8": {
   "key": "NOTHING ON THE HEAD",
@@ -53720,10 +53720,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 1:ungu lebar kepala polos sayap pink;7:ungu lebar kepala polos"
+  "note": "kind=no-head-item via manual visual subagent: 1:ungu lebar kepala polos sayap pink;7:ungu lebar kepala polos | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "c0d810671a6baeb071a00f46": {
   "key": "NOTHING ON THE HEAD",
@@ -53743,10 +53743,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 3:merah kepala polos sayap putih;5:merah garis kepala polos"
+  "note": "kind=no-head-item via manual visual subagent: 3:merah kepala polos sayap putih;5:merah garis kepala polos | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "77b44c0175d515dd3658828f": {
   "key": "NOTHING ON THE HEAD",
@@ -53766,10 +53766,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 1:hijau kepala polos sayap pink;7:oranye kepala polos sayap ungu"
+  "note": "kind=no-head-item via manual visual subagent: 1:hijau kepala polos sayap pink;7:oranye kepala polos sayap ungu | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "79672f1b3f46f873cf408ac4": {
   "key": "NOTHING ON THE HEAD",
@@ -53789,10 +53789,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 3:merah kepala polos sayap ungu;8:biru kepala polos sayap ungu"
+  "note": "kind=no-head-item via manual visual subagent: 3:merah kepala polos sayap ungu;8:biru kepala polos sayap ungu | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "4672450bfaf605e775b2d61e": {
   "key": "NOTHING ON THE HEAD",
@@ -53881,10 +53881,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 2:biru kepala polos sayap pink;4:hijau kepala polos"
+  "note": "kind=no-head-item via manual visual subagent: 2:biru kepala polos sayap pink;4:hijau kepala polos | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "4a0a39be3ccf94574f230a71": {
   "key": "NOTHING ON THE HEAD",
@@ -53914,23 +53914,23 @@
   "need": 2,
   "target_boxes": [
    1,
-   7
+   5
   ],
   "target_points": [
    [
-    0.375,
-    0.25
+    0.3989,
+    0.2678
    ],
    [
-    0.875,
-    0.75
+    0.3652,
+    0.7434
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 2:pink kepala polos sayap putih;8:ungu kepala polos sayap putih"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 8] salah -> visual ulang [2, 6] (aturan 1-atribut). evidence: 1:H-propeller 2:B-bald 3:H-spikes 4:H-antenna 5:H-propeller 6:B-bald 7:H-horns 8:H-horns"
  },
  "e6da078686322d0d65987ee5": {
   "key": "NOTHING ON THE HEAD",
@@ -53950,10 +53950,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 2:biru lebar kepala polos sayap pink;7:pink lebar kepala polos sayap biru"
+  "note": "kind=no-head-item via manual visual subagent: 2:biru lebar kepala polos sayap pink;7:pink lebar kepala polos sayap biru | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "bc33021cf2f839e59771aaf2": {
   "key": "NOTHING ON THE HEAD",
@@ -53973,10 +53973,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 1:oranye kepala polos;4:pink garis kepala polos"
+  "note": "kind=no-head-item via manual visual subagent: 1:oranye kepala polos;4:pink garis kepala polos | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "d5329f20e28bb77cbc54a580": {
   "key": "NOTHING ON THE HEAD",
@@ -53996,10 +53996,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 5:kuning kepala polos;6:pink kepala polos sayap putih"
+  "note": "kind=no-head-item via manual visual subagent: 5:kuning kepala polos;6:pink kepala polos sayap putih | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "e707d386211026c6b00c4cc0": {
   "key": "NOTHING ON THE HEAD",
@@ -54019,10 +54019,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 5:hijau kepala polos;6:kuning kepala polos sayap pink"
+  "note": "kind=no-head-item via manual visual subagent: 5:hijau kepala polos;6:kuning kepala polos sayap pink | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "9ef56cb6f7f1b311ad5528a5": {
   "key": "NOTHING ON THE HEAD",
@@ -54042,33 +54042,33 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 4:ungu kepala polos sayap pink;6:teal lebar kepala polos sayap pink"
+  "note": "kind=no-head-item via manual visual subagent: 4:ungu kepala polos sayap pink;6:teal lebar kepala polos sayap pink | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "fd8eeeb1ecda2e5e1e6e3d50": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   1,
+   4,
    6
   ],
   "target_points": [
    [
-    0.375,
-    0.25
+    0.1175,
+    0.7689
    ],
    [
-    0.625,
-    0.75
+    0.6109,
+    0.7755
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 2:teal telinga panjang polos;7:hijau kepala polos sayap ungu"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 7] salah -> visual ulang [5, 7] (aturan 1-atribut). evidence: 5 purple bald smooth dome, 7 green bald smooth dome; 1 propeller,2 ears,3 horns,4 spikes,6 horns,8 propeller disqualify. Archived 2 has ears."
  },
  "da3240815c3dc275b642f3ab": {
   "key": "NOTHING ON THE HEAD",
@@ -54088,10 +54088,10 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 1:ungu kepala polos sayap pink;3:oranye kepala polos sayap putih"
+  "note": "kind=no-head-item via manual visual subagent: 1:ungu kepala polos sayap pink;3:oranye kepala polos sayap putih | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "3ef71c453640eaaab5842223": {
   "key": "NOTHING ON THE HEAD",
@@ -54120,24 +54120,24 @@
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   1,
+   5,
    7
   ],
   "target_points": [
    [
-    0.375,
-    0.25
+    0.3825,
+    0.774
    ],
    [
-    0.875,
-    0.75
+    0.861,
+    0.7917
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 2:pink kepala polos;8:merah kepala polos sayap putih"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 8] salah -> visual ulang [6, 8] (aturan 1-atribut). evidence: 1:horns 2:propeller 3:spikes 4:horns 5:antenna 6:bald 7:spikes 8:bald"
  },
  "e86d865b14c7c3078a825a18": {
   "key": "NOTHING ON THE HEAD",
@@ -54157,33 +54157,33 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 1:ungu lebar kepala polos sayap ungu;2:kuning kepala polos sayap pink"
+  "note": "kind=no-head-item via manual visual subagent: 1:ungu lebar kepala polos sayap ungu;2:kuning kepala polos sayap pink | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "ed9f1e001bc64b211794d204": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
-   2,
+   1,
    4
   ],
   "target_points": [
    [
-    0.625,
-    0.25
+    0.3528,
+    0.2713
    ],
    [
-    0.125,
-    0.75
+    0.1229,
+    0.7647
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 3:hijau telinga panjang polos;5:teal lebar kepala polos sayap putih"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 5] salah -> visual ulang [2, 5] (aturan 1-atribut). evidence: 1:H-horns 2:B-bald 3:E-ears 4:S-spikes 5:B-bald 6:H-horns 7:S-spikes 8:P-propeller"
  },
  "ec459b7a7e2fb8e1823a83d9": {
   "key": "NOTHING ON THE HEAD",
@@ -54203,35 +54203,12 @@
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 7:ungu kepala polos;8:merah kepala polos sayap biru"
+  "note": "kind=no-head-item via manual visual subagent: 7:ungu kepala polos;8:merah kepala polos sayap biru | audit grid: setuju (cek ulang independen 1-atribut)"
  },
  "a04a3770c071751628e11b5c": {
-  "key": "NOTHING ON THE HEAD",
-  "need": 2,
-  "target_boxes": [
-   2,
-   4
-  ],
-  "target_points": [
-   [
-    0.625,
-    0.25
-   ],
-   [
-    0.125,
-    0.75
-   ]
-  ],
-  "source": [
-   "manual_grid_terminal"
-  ],
-  "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 3:merah telinga panjang polos;5:ungu kepala polos"
- },
- "1d1eac93e7d8cf8c87d0861e": {
   "key": "NOTHING ON THE HEAD",
   "need": 2,
   "target_boxes": [
@@ -54240,19 +54217,42 @@
   ],
   "target_points": [
    [
-    0.375,
-    0.25
+    0.3902,
+    0.2612
    ],
    [
-    0.125,
-    0.75
+    0.1218,
+    0.7969
    ]
   ],
   "source": [
-   "manual_grid_terminal"
+   "manual_vision_single_attr"
   ],
   "verified": true,
-  "note": "kind=no-head-item via manual visual subagent: 2:ungu telinga panjang polos;5:biru kepala polos"
+  "note": "koreksi audit manual_grid_terminal: arsip lama [3, 5] salah -> visual ulang [2, 5] (aturan 1-atribut). evidence: 1:H-antenna 2:B-bald 3:H-ears 4:H-spikes 5:B-bald 6:H-propeller 7:H-horns 8:H-antenna"
+ },
+ "1d1eac93e7d8cf8c87d0861e": {
+  "key": "NOTHING ON THE HEAD",
+  "need": 2,
+  "target_boxes": [
+   0,
+   4
+  ],
+  "target_points": [
+   [
+    0.1075,
+    0.2542
+   ],
+   [
+    0.1437,
+    0.7848
+   ]
+  ],
+  "source": [
+   "manual_vision_single_attr"
+  ],
+  "verified": true,
+  "note": "koreksi audit manual_grid_terminal: arsip lama [2, 5] salah -> visual ulang [1, 5] (aturan 1-atribut). evidence: 1:bald 2:long-ears 3:antenna 4:spikes 5:bald 6:horns 7:antenna 8:antenna"
  },
  "016276961c8116467b326565": {
   "key": "NOTHING ON THE HEAD",
