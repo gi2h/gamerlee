@@ -2452,19 +2452,10 @@ class GamerleeBot:
                           mons[idx[need - 1]].get("headitem_conf", 0.0))
             else:
                 margin = 0.5
-            _csc = [self._headitem_score(img, m["box"]) for m in mons]
-            _cidx = sorted(range(len(mons)),
-                           key=lambda k: _csc[k])[:need]
-            if set(_cidx) != set(idx[:need]):
-                _lo2 = (mons[idx[need - 1]].get("headitem_conf", 0.0)
-                        if len(idx) >= need else 9)
-                if _lo2 < 0.25 and margin >= 0.5:
-                    _log("gamerlee: no-head-item kontur beda tapi gap "
-                         "conf YOLO jelas — pakai picks YOLO", "INF")
-                else:
-                    _log("gamerlee: no-head-item kontur tidak sepakat — "
-                         "refresh", "WRN")
-                    margin = 0.0
+            # Veto kontur dicabut 11/12: v8 ranking head_item terbukti
+            # 97.4% di holdout val (37/38) vs kontur definisi lama yang
+            # sering tidak sepakat. Pengaman tersisa = margin>=thresh.
+            pass
             thresh = 0.10
         elif "head" in key_all:
             if not headitem_all:
