@@ -566,6 +566,10 @@ class GamerleeBot:
                 ).replace("=", "")[:32]
             _f["private_ip"] = "192.168.1.10"
             _f["website_url"] = ""
+            _hcf = any(c.name == "cf_clearance" and c.value
+                       for c in self.sess.cookies.jar)
+            _log(f"gamerlee: direct login POST cf_clearance="
+                 f"{'ada' if _hcf else 'TIDAK'}", "WRN")
             _r2 = self._request(
                 "POST", "https://gamerlee.com/arena/access/enter", data=_f,
                 timeout=40, headers={"Referer": "https://gamerlee.com/"})
@@ -590,7 +594,9 @@ class GamerleeBot:
                 _log("gamerlee: direct login verifikasi browser gagal",
                      "WRN")
             else:
-                _log("gamerlee: direct login belum terverifikasi", "WRN")
+                _log(f"gamerlee: direct login belum terverifikasi "
+                     f"status={_r2.status_code} "
+                     f"toasts={_toasts[:220]!r}", "WRN")
             return False
         return False
 
