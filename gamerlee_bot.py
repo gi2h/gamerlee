@@ -622,10 +622,18 @@ class GamerleeBot:
                      f"ketemu title={driver.title[:40]!r} "
                      f"inputs={_dbg}", "WRN")
                 return False
+            _npw = 0
+            try:
+                _npw = len([e for e in driver.find_elements(
+                    By.CSS_SELECTOR, "input[type='password']")
+                    if e.is_displayed()])
+            except Exception:
+                pass
             _log(f"gamerlee: headless login pakai input "
                  f"name={_inp.get_attribute('name')!r} "
                  f"type={_inp.get_attribute('type')!r} "
-                 f"pass_env={'ada' if _pass else 'kosong'}", "WRN")
+                 f"pass_env={'ada' if _pass else 'kosong'} "
+                 f"pw_fields={_npw}", "WRN")
             try:
                 _inp.click()
                 _inp.clear()
@@ -687,10 +695,16 @@ class GamerleeBot:
                     break
                 time.sleep(3)
             if not _ok:
+                _hints = [ln.strip()[:160] for ln in _body.split("\n")
+                          if any(k in ln.lower() for k in
+                                  ("invalid", "wrong", "error",
+                                   "password", "captcha", "faucetpay",
+                                   "not exist", "incorrect", "failed"))
+                          ][:6]
                 _log(f"gamerlee: headless login belum terverifikasi "
                      f"url={driver.current_url[:90]!r} "
                      f"title={driver.title[:50]!r} "
-                     f"body={_body[:320]!r}", "WRN")
+                     f"hints={_hints}", "WRN")
                 return False
             _cookies = {c["name"]: c["value"]
                         for c in driver.get_cookies()
