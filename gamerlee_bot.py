@@ -523,7 +523,11 @@ class GamerleeBot:
             from selenium.webdriver.chrome.options import Options
             from selenium.webdriver.common.by import By
             opts = Options()
-            opts.add_argument("--headless=new")
+            # Headful default (headless=False) per instruksi user:
+            # rendering nyata di Xvfb lebih bisa diinteraksi.
+            # Headless hanya bila GAMERLEE_HEADLESS=1.
+            if os.environ.get("GAMERLEE_HEADLESS", "0") == "1":
+                opts.add_argument("--headless=new")
             opts.add_argument("--no-sandbox")
             opts.add_argument("--disable-dev-shm-usage")
             opts.add_argument("--disable-gpu")
@@ -532,6 +536,17 @@ class GamerleeBot:
                    "AppleWebKit/537.36 (KHTML, like Gecko) "
                    "Chrome/131.0.0.0 Safari/537.36")
             opts.add_argument(f"--user-agent={_ua}")
+            if os.environ.get("GAMERLEE_HEADLESS", "0") != "1" and \
+                    not os.environ.get("DISPLAY"):
+                try:
+                    import subprocess as _sp
+                    _sp.Popen(["Xvfb", ":99", "-screen", "0",
+                               "1280x900x24"], stdout=_sp.DEVNULL,
+                              stderr=_sp.DEVNULL)
+                    os.environ["DISPLAY"] = ":99"
+                    time.sleep(2)
+                except Exception:
+                    pass
             driver = webdriver.Chrome(options=opts)
             driver.set_page_load_timeout(90)
             _log("gamerlee: headless login mulai (Chromium)", "WRN")
