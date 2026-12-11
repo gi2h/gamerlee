@@ -10,4 +10,4 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 COPY requirements.txt .
 RUN pip install -r requirements.txt
 COPY . .
-CMD ["xvfb-run", "-a", "python3", "-u", "gamerlee_runner.py"]
+CMD ["python3", "-u", "gamerlee_runner.py"]
