@@ -1,0 +1,7 @@
+curl-cffi
+opencv-python-headless
+numpy
+onnxruntime
+requests
+cloudscraper
+selenium

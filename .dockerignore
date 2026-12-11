@@ -1,0 +1,5 @@
+__pycache__/
+*.log
+fp/puzzle_bank/*
+!fp/puzzle_bank/.gitkeep
+fp/gamerlee_runner.lock

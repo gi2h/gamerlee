@@ -1,0 +1,33 @@
+Gamerlee bot - paket Railway (flow sama seperti di Termux)
+
+JALAN
+  Docker:  docker build -t gamerlee . && docker run --rm gamerlee
+  Railway: deploy folder ini sebagai service dari Dockerfile.
+  Log hanya ke stdout (Railway logs), tidak disimpan ke file.
+
+AKUN & LOGIN (Selenium/Chromium headless)
+  Default akun: chusmyoh@gmail.com (env GAMERLEE_ACCOUNT / GAMERLEE_EMAIL).
+  Paket ini SENGAJA tanpa cookie lama (auth.json/cookies.txt/session.txt
+  snapshot akun sebelumnya dihapus agar tidak bentrok).
+  Bot login otomatis memakai Chromium headless di dalam container:
+  tunggu Cloudflare selesai -> isi form login email (dan password dari
+  env GAMERLEE_PASSWORD bila situs meminta) -> verifikasi halaman
+  /play/ltc -> export snapshot cookie ke fp/gamerlee_auth.json.
+  Di Railway Variables set: GAMERLEE_PASSWORD bila perlu.
+  Login headless dipanggil otomatis saat sesi mati / CF challenge /
+  form claim tidak ada; matikan dengan GAMERLEE_HEADLESS_LOGIN=0.
+
+CATATAN PLATFORM
+  - IP datacenter Railway hampir pasti di-challenge Cloudflare;
+    penanganan login/CF di container memakai Chromium headless di atas.
+    Fallback Seledroid/browser lokal Termux tidak ada di container
+    (kode dilewati dengan aman bila binary tidak ditemukan).
+  - Ranker guard dimatikan di Docker (GAMERLEE_RANKER_GUARD=off)
+    karena butuh korpus bank lokal; YOLO + arsip + fallback coin tetap.
+  - Model: YOLO v5bw (best.onnx) saja. Tidak ada file training.
+
+FLOW COIN
+  Urutan fallback: ltc -> sol -> eth -> bnb -> dash -> usdt -> coin lain.
+  Tetap di coin yang masih credited; pindah hanya jika popup
+  insufficient (pool kosong); try again (saldo ada) -> ulangi coin sama.
+  State coin tersimpan di fp/gamerlee_coin_state.json.
