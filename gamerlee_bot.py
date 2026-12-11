@@ -622,6 +622,10 @@ class GamerleeBot:
                      f"ketemu title={driver.title[:40]!r} "
                      f"inputs={_dbg}", "WRN")
                 return False
+            _log(f"gamerlee: headless login pakai input "
+                 f"name={_inp.get_attribute('name')!r} "
+                 f"type={_inp.get_attribute('type')!r} "
+                 f"pass_env={'ada' if _pass else 'kosong'}", "WRN")
             try:
                 _inp.click()
                 _inp.clear()
@@ -683,8 +687,10 @@ class GamerleeBot:
                     break
                 time.sleep(3)
             if not _ok:
-                _log("gamerlee: headless login belum terverifikasi "
-                     "di /play/ltc", "WRN")
+                _log(f"gamerlee: headless login belum terverifikasi "
+                     f"url={driver.current_url[:90]!r} "
+                     f"title={driver.title[:50]!r} "
+                     f"body={_body[:320]!r}", "WRN")
                 return False
             _cookies = {c["name"]: c["value"]
                         for c in driver.get_cookies()
