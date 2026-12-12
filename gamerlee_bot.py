@@ -2742,20 +2742,35 @@ class GamerleeBot:
 
         miner = threading.Thread(target=_mine, daemon=True)
         miner.start()
-        try:
-            raw = self._request("GET", urljoin("https://gamerlee.com/", pic_url),
-                                timeout=30).content
-            # badge tidak dipakai untuk validasi solve; lewati agar hemat TTL
-        except Exception as e:
-            _log(f"gamerlee: puzzle pic gagal {str(e)[:90]}", "WRN")
-            return False
-        self._save_template(ag, raw)
-        img = cv2.imdecode(np.frombuffer(raw, np.uint8), cv2.IMREAD_COLOR)
-        if img is None:
-            return False
-        det = self._detect_picks_yolo(ag, img) if YOLO_ONLY_MODE \
-            else self._detect_picks(ag, img)
-        W, H = img.shape[1], img.shape[0]
+        _cache = getattr(self, "_solve_cache", None)
+        if _cache is None:
+            _cache = {}
+            self._solve_cache = _cache
+        _gid_c = ag.get("gid", "")
+        if _gid_c in _cache:
+            det = _cache[_gid_c]
+        else:
+            try:
+                raw = self._request("GET", urljoin("https://gamerlee.com/", pic_url),
+                                    timeout=30).content
+                # badge tidak dipakai untuk validasi solve; lewati agar hemat TTL
+            except Exception as e:
+                _log(f"gamerlee: puzzle pic gagal {str(e)[:90]}", "WRN")
+                return False
+            self._save_template(ag, raw)
+            img = cv2.imdecode(np.frombuffer(raw, np.uint8), cv2.IMREAD_COLOR)
+            if img is None:
+                return False
+            det = self._detect_picks_yolo(ag, img) if YOLO_ONLY_MODE \
+                else self._detect_picks(ag, img)
+            if det is not None:
+                if len(_cache) >= 128:
+                    _cache.pop(next(iter(_cache)))
+                _cache[_gid_c] = det
+        if det is not None:
+            W, H = det["W"], det["H"]
+        else:
+            W, H = img.shape[1], img.shape[0]
         manual_sel = None
         if det is None:
             _log("gamerlee: deteksi YOLO gagal (monster < need) — "
@@ -3329,6 +3344,7 @@ class GamerleeBot:
         direct_claim = False
         if ag.get("s") == "puzzle":
             solved = False
+            _gid_seen = {}
             for _attempt in range(1, TEMPLATE_REFRESH_MAX + 1):
                 puzzle_at = time.time()
                 res = self._solve_puzzle(ag, t_puzzle=puzzle_at)
@@ -3344,6 +3360,11 @@ class GamerleeBot:
                     base_wait = min(10, max(3, exp_s -
                                             int(time.time() - puzzle_at) + 1))
                     wait_s = max(3, base_wait + random.randint(-2, 3))
+                    _g_now = ag.get("gid", "")
+                    _first_seen = _gid_seen.setdefault(_g_now, time.time())
+                    _remain = 40 - (time.time() - _first_seen)
+                    if _remain > wait_s:
+                        wait_s = min(45, int(_remain))
                     _log(f"gamerlee: refresh puzzle baru dalam {wait_s}s "
                          f"(attempt {_attempt}/{TEMPLATE_REFRESH_MAX})",
                          "WRN")
@@ -3467,13 +3488,20 @@ class GamerleeBot:
                          "Referer": _url})
             _h3 = _r3.text or ""
             _t3 = text_of(_h3)
-            _r4 = self._request("GET", _url, timeout=40)
-            _h4 = _r4.text or ""
-            _t4 = text_of(_h4)
-            _new_c, _new_e = claims_info(_h4)
+            _blob0 = _h3 + " " + _t3
+            _low0 = _blob0.lower()
+            if "has been send" in _low0 or "has been sent" in _low0:
+                _h4 = ""
+                _new_c, _new_e = None, "?"
+                _blob = _blob0
+            else:
+                _r4 = self._request("GET", _url, timeout=40)
+                _h4 = _r4.text or ""
+                _t4 = text_of(_h4)
+                _new_c, _new_e = claims_info(_h4)
+                _blob = _blob0 + " " + _h4 + " " + _t4
             self._save_session()
             self._persist_px()
-            _blob = _h3 + " " + _t3 + " " + _h4 + " " + _t4
             _low = _blob.lower()
             _toasts = re.findall(
                 r"Toast\.fire\(\s*\{(.{0,900}?)\}\s*\)", _blob, re.S)
