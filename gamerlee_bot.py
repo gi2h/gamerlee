@@ -80,7 +80,7 @@ def _mask_proxy(u):
 # GAMERLEE_GATE_MODE=auto only after the v4 model passes the label audit.
 GATE_MODE = os.environ.get("GAMERLEE_GATE_MODE", "manual").strip().lower()
 MANUAL_GATE = GATE_MODE != "auto"
-YOLO_ONNX_PATH = f"{HOME}/fp/yolo_runs/monster_v8bw/weights/best.onnx"
+YOLO_ONNX_PATH = f"{HOME}/fp/yolo_runs/monster_v10bw/weights/best.onnx"
 YOLO_IMGSZ = 512
 YOLO_CONF = 0.25
 YOLO_BW_MODE = True  # v5bw dilatih BW dinamis; inferensi wajib BW sama
@@ -1906,7 +1906,7 @@ class GamerleeBot:
                 sc = row[4:]
                 cls = int(np.argmax(sc))
                 conf = float(sc[cls])
-                if conf < YOLO_CONF:
+                if conf < (0.10 if cls in (3, 4) else YOLO_CONF):
                     continue
                 bx = ((cx - w / 2) - px) / scale
                 by = ((cy - h / 2) - py) / scale
@@ -1917,9 +1917,10 @@ class GamerleeBot:
             for cls, items in cand.items():
                 if not items:
                     continue
+                _ct = 0.10 if cls in (3, 4) else YOLO_CONF
                 idx = cv2.dnn.NMSBoxes([b for b, _s in items],
                                        [s for _b, s in items],
-                                       YOLO_CONF, 0.45)
+                                       _ct, 0.45)
                 flat = np.array(idx).flatten().tolist() if len(idx) else []
                 for i in flat:
                     b, s = items[int(i)]
