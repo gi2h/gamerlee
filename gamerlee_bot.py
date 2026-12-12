@@ -1728,7 +1728,7 @@ class GamerleeBot:
                         self._sel_try_sig = self._cookie_sig
                         if self._local_browser_cf_refresh(url):
                             continue
-                        if self._selenium_cf_refresh(url):
+                        if self._selenium_cf_refresh(url, prefer_local=True):
                             continue
                     # Fallback terakhir: Playwright Proot Ubuntu, sekali
                     # per set cookie. Script-nya menyimpan sesi hanya bila
@@ -3147,7 +3147,8 @@ class GamerleeBot:
                             "https://gamerlee.com/play/ltc"):
                         continue
                     if self._selenium_cf_refresh(
-                            "https://gamerlee.com/play/ltc"):
+                            "https://gamerlee.com/play/ltc",
+                            prefer_local=True):
                         continue
                     return 300
                 if "refill your faucet" in h.lower() or \
