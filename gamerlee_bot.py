@@ -116,7 +116,8 @@ AUTO_SOLVE = False  # submit otomatis generik selalu dimatikan
 TEMPLATE_AUTO_SOLVE = not MANUAL_GATE
 YOLO_ONLY_MODE = True  # skip template advice di jalur solve; contour hanya untuk analyzer/harvester
 TEMPLATE_AUTO_KINDS = {"size", "upside-down", "tilted",
-                       "with-wings", "no-head-item", "head-most"}
+                       "with-wings", "no-head-item", "head-most",
+                       "no-wings"}
                        # KINDS terbaik terukur (gold 114 + submit live):
                        # size 100% hybrid / 98.7% live, upside 100% / 89.8%
                        # -> auto penuh. tilted 91.7% gold (YOLO menang
@@ -2456,8 +2457,9 @@ class GamerleeBot:
             # Veto kontur dicabut 11/12: v8 ranking head_item terbukti
             # 97.4% di holdout val (37/38) vs kontur definisi lama yang
             # sering tidak sepakat. Pengaman tersisa = margin>=thresh.
+            # Kalibrasi v10 (val294): @0.11 presisi 0.99 cov 0.82.
             pass
-            thresh = 0.10
+            thresh = 0.11
         elif "head" in key_all:
             if not headitem_all:
                 _log("gamerlee: YOLO head_item belum ada — refresh/harvest",
@@ -2492,7 +2494,8 @@ class GamerleeBot:
                               mons[idx[need - 1]].get("wing_conf", 0.0))
                 else:
                     margin = 0.5
-                thresh = 0.10
+                # Kalibrasi v10 (val294): @0.05 presisi 1.00 cov 0.68.
+                thresh = 0.05
             else:
                 kind = "with-wings"
                 idx = sorted(range(len(mons)),
