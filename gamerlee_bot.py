@@ -346,6 +346,22 @@ def _cf_blocked(resp):
             "_cf_chl_opt" in txt or "cf-browser-verification" in txt)
 
 
+_TMPL_LIB_CACHE = None
+
+
+def _load_template_lib_nowings():
+    global _TMPL_LIB_CACHE
+    if _TMPL_LIB_CACHE is not None:
+        return _TMPL_LIB_CACHE
+    _p = f"{HOME}/fp/template_lib_nowings.npz"
+    if not os.path.exists(_p):
+        return None
+    _d = np.load(_p)
+    _TMPL_LIB_CACHE = (_d["X"].astype(np.float32),
+                       _d["y"].astype(np.float32))
+    return _TMPL_LIB_CACHE
+
+
 class GamerleeBot:
     def __init__(self, email):
         self.email = email
@@ -2486,16 +2502,50 @@ class GamerleeBot:
             if "no wing" in text_all or "without wing" in text_all or \
                     "wingless" in text_all:
                 kind = "no-wings"
-                idx = sorted(range(len(mons)),
-                             key=lambda k: mons[k].get("wing_conf", 0.0))
-                picked = byname(idx[:need])
-                if len(idx) > need:
-                    margin = (mons[idx[need]].get("wing_conf", 0.0) -
-                              mons[idx[need - 1]].get("wing_conf", 0.0))
-                else:
-                    margin = 0.5
-                # Kalibrasi v10 (val294): @0.05 presisi 1.00 cov 0.68.
-                thresh = 0.05
+                _tmpl_ok = False
+                try:
+                    _lib = _load_template_lib_nowings()
+                except Exception:
+                    _lib = None
+                if _lib is not None:
+                    _X, _y = _lib
+                    _hog = cv2.HOGDescriptor((64, 128), (16, 16), (8, 8),
+                                             (8, 8), 9)
+                    _tw, _th = W // 4, H // 2
+                    _scores = []
+                    for _m in mons:
+                        _col = min(3, max(0, int(_m["cx"] / max(_tw, 1))))
+                        _row = 1 if _m["cy"] >= _th else 0
+                        _crop = img[_row*_th:(_row+1)*_th,
+                                    _col*_tw:(_col+1)*_tw]
+                        _g = cv2.resize(
+                            cv2.cvtColor(_crop, cv2.COLOR_BGR2GRAY),
+                            (64, 128))
+                        _v = _hog.compute(_g).flatten().astype(np.float32)
+                        _n = np.linalg.norm(_v)
+                        if _n > 0:
+                            _v = _v / _n
+                        _sims = _X @ _v
+                        _top = np.argpartition(-_sims, 15)[:15]
+                        _scores.append(float(_y[_top].mean()))
+                    idx = sorted(range(len(mons)), key=lambda k: -_scores[k])
+                    picked = byname(idx[:need])
+                    margin = (_scores[idx[need - 1]] - _scores[idx[need]]
+                              if len(idx) > need else 1.0)
+                    # Kalibrasi template (val294): @0.10 presisi 1.00 cov 0.89.
+                    thresh = 0.10
+                    _tmpl_ok = True
+                if not _tmpl_ok:
+                    idx = sorted(range(len(mons)),
+                                 key=lambda k: mons[k].get("wing_conf", 0.0))
+                    picked = byname(idx[:need])
+                    if len(idx) > need:
+                        margin = (mons[idx[need]].get("wing_conf", 0.0) -
+                                  mons[idx[need - 1]].get("wing_conf", 0.0))
+                    else:
+                        margin = 0.5
+                    # Kalibrasi v10 (val294): @0.05 presisi 1.00 cov 0.68.
+                    thresh = 0.05
             else:
                 kind = "with-wings"
                 idx = sorted(range(len(mons)),
